@@ -33,3 +33,4 @@
 - gl, coherencia pendiente (23-11): «Lei Orgánica …» → «Lei orgánica …» (BOE en gallego) en gl-008, 012, 023, 028, 033, 035, 036; títulos de leyes con su versión gallega oficial.
 - gl, coherencia pendiente (23-11, DRAG): «estatus» → «status» (21 casos) y «punteiro/a» adjetivo → «de vangarda» (13 casos) en lotes anteriores; añadir a traductor.md.
 - gl, coherencia pendiente (23-11): «contorno» (entorno) → «contorna» y «avellentamento» → «envellecemento» en lotes anteriores (ctx_gl.py).
+- Origen (es): pfac-0079 atribuye a la «LO 1/2023» el título de la LO 2/2010 (traducido tal cual, regla 11).
