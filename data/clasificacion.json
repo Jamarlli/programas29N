@@ -12183,10 +12183,10 @@
  },
  {
   "id": "fa-0216",
-  "huella": "11ae0e8d18ff1ef16aaca1ae5f8aecb34f6fb738",
+  "huella": "d3db88b4e9d430e214cc94f8a85fce6aabc47e20",
   "subtema": "cultura",
   "otros": [],
-  "titular": "Garantizar por ley al menos el 0,2 % del PIB para cultura",
+  "titular": "Destinar a cultura el 2 % del gasto público durante la legislatura",
   "ejes": [],
   "nota": ""
  },
@@ -13537,6 +13537,17 @@
   "nota": ""
  },
  {
+  "id": "fa-1001",
+  "huella": "a11cf6819ea5cf1c94e8cf21f017d2f19373bb89",
+  "subtema": "trab-salarios",
+  "otros": [
+   "trab-sindicatos"
+  ],
+  "titular": "Cláusulas obligatorias de revisión salarial según el IPC en los convenios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
   "id": "fa-0348",
   "huella": "61c481aefbc7aaccc404160fd9475afdc15b09c1",
   "subtema": "trab-salarios",
@@ -13673,15 +13684,6 @@
    "dig-ia"
   ],
   "titular": "La introducción de inteligencia artificial, materia de negociación obligatoria",
-  "ejes": [],
-  "nota": ""
- },
- {
-  "id": "fa-0362",
-  "huella": "17b4249d23172e63e548c70eb148f7f72d05245b",
-  "subtema": "trab-contratos-despido",
-  "otros": [],
-  "titular": "Despido, contratación y protección a los trabajadores",
   "ejes": [],
   "nota": ""
  },
@@ -13908,15 +13910,6 @@
    "clima"
   ],
   "titular": "Estándares laborales obligatorios frente a olas de calor y riesgos climáticos",
-  "ejes": [],
-  "nota": ""
- },
- {
-  "id": "fa-0387",
-  "huella": "ddad7c1290199754eabbd4e1bda5251c37e637b5",
-  "subtema": "trab-contratos-despido",
-  "otros": [],
-  "titular": "Teletrabajo, formación, prácticas y trabajo del hogar",
   "ejes": [],
   "nota": ""
  },
@@ -16471,21 +16464,21 @@
  },
  {
   "id": "fa-0650",
-  "huella": "f7cb0f33061094a84c9942eb14a335273a6e20dc",
+  "huella": "d15f7ff6de799d9c90a00eec47fb1764d701f371",
   "subtema": "eco-autonomos-pymes",
   "otros": [
    "imp-iva-indirectos"
   ],
-  "titular": "IVA franquiciado: sin liquidaciones periódicas por debajo de 85.000 euros anuales",
+  "titular": "IVA franquiciado opcional para quien facture menos de 85.000 euros anuales",
   "ejes": [],
   "nota": ""
  },
  {
   "id": "fa-0651",
-  "huella": "e6339d7cde8394ebbe69c3f0fda83df60e860bf7",
+  "huella": "f691fab78f3aab6a29241bb64373708b56da4626",
   "subtema": "eco-autonomos-pymes",
   "otros": [],
-  "titular": "Cotización fija bonificada para autónomos con ingresos inferiores al SMI",
+  "titular": "Mantener la tarifa plana de 88 euros mientras se ingrese menos del SMI",
   "ejes": [],
   "nota": ""
  },
@@ -16500,12 +16493,12 @@
  },
  {
   "id": "fa-0653",
-  "huella": "7a24456831578e10a9c6e8e006f02ce28b2ee983",
+  "huella": "c502c2e7a63158950a9295ca39713e9e508c3844",
   "subtema": "eco-burocracia",
   "otros": [
    "eco-autonomos-pymes"
   ],
-  "titular": "Reforzar la ventanilla única y la digitalización para reducir trámites",
+  "titular": "Reforzar la ventanilla única y unificar las ayudas a pymes y autónomos",
   "ejes": [],
   "nota": ""
  },
@@ -16558,7 +16551,7 @@
  },
  {
   "id": "fa-0659",
-  "huella": "baaca59146e9459dc8372972e73e88f80b3005ca",
+  "huella": "56628d011906b6ab14bac286519e2e67a7b4cfcf",
   "subtema": "eco-autonomos-pymes",
   "otros": [],
   "titular": "Reformar la LAU para proteger el alquiler de locales con contratos de 5 años",

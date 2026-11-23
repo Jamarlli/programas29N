@@ -180,9 +180,30 @@ def promote_titles(lines, titles, level, fmt, maxlen=160):
     return lines, missing
 
 
+# Frases que la versión del PDF del 17-11 (19:08) parte en dos párrafos en un salto de página,
+# con la segunda mitad en mayúscula o como subpunto, y que join_broken no une.
+FA_CORTES = [('Acuerdo para el Empleo y la', 'Negociación Colectiva (AENC) vigente'),
+             ('que nos fue arrebatada sin', 'diálogo ni justificación')]
+
+
+def unir_cortes(lines, cortes):
+    out = []
+    for l in lines:
+        s = re.sub(r'^\s*- ', '', l).strip()
+        k = len(out) - 1
+        while k >= 0 and not out[k].strip():
+            k -= 1
+        if s and k >= 0 and any(out[k].rstrip().endswith(a) and s.startswith(b) for a, b in cortes):
+            out = out[:k] + [out[k].rstrip() + ' ' + s]
+            continue
+        out.append(l)
+    return out
+
+
 def clean_fa(lines):
     lines = drop_range(lines, lambda l: 'Contenido' in l and l.startswith('#'),
                        lambda l: l.strip() and not l.startswith('|'))
+    lines = unir_cortes(lines, FA_CORTES)
     out = []
     for l in lines:
         s = l.strip()

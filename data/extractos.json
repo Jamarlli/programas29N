@@ -17459,8 +17459,8 @@
    "2.6. La cultura como derecho"
   ],
   "pagina": 34,
-  "palabras": 31,
-  "texto": "- Suelo de inversión pública del 0,2 % del PIB: Garantizaremos por ley una asignación presupuestaria mínima continuada destinada a la cultura de al menos el 0,2 % del PIB estatal."
+  "palabras": 39,
+  "texto": "- Inversión en cultura del 2 % del gasto público: Alcanzaremos durante la legislatura el objetivo de destinar a cultura el 2 % del gasto total del conjunto de las administraciones públicas, tal y como recomienda la Unión Europea."
  },
  {
   "id": "fa-0217",
@@ -19350,9 +19350,23 @@
   "texto": "- Prohibición de absorción y compensación del SMI: Aclararemos con urgencia las reglas de fijación del SMI imponiendo la prohibición explícita de que pueda ser absorbido o compensado mediante complementos o pluses salariales."
  },
  {
-  "id": "fa-0348",
+  "id": "fa-1001",
   "partido": "fa",
   "orden": 348,
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "04. Salarios y pensiones dignos y precios asequibles",
+   "4.1. Salarios que deben crecer, más tiempo para la vida"
+  ],
+  "pagina": 51,
+  "palabras": 54,
+  "texto": "- Cláusulas de revisión salarial ligadas al IPC: Modificaremos el Estatuto de los Trabajadores para que los convenios colectivos incluyan obligatoriamente cláusulas de revisión salarial que preserven el poder adquisitivo. Cuando el convenio no las prevea, las retribuciones pactadas se revisarán de forma subsidiaria conforme al IPC: si suben los precios, suben los salarios."
+ },
+ {
+  "id": "fa-0348",
+  "partido": "fa",
+  "orden": 349,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -19366,7 +19380,7 @@
  {
   "id": "fa-0349",
   "partido": "fa",
-  "orden": 349,
+  "orden": 350,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -19380,7 +19394,7 @@
  {
   "id": "fa-0350",
   "partido": "fa",
-  "orden": 350,
+  "orden": 351,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -19394,7 +19408,7 @@
  {
   "id": "fa-0351",
   "partido": "fa",
-  "orden": 351,
+  "orden": 352,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -19408,21 +19422,21 @@
  {
   "id": "fa-0352",
   "partido": "fa",
-  "orden": 352,
+  "orden": 353,
   "tipo": "medida",
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida"
   ],
-  "pagina": 51,
+  "pagina": 52,
   "palabras": 40,
   "texto": "- Exigiremos a las empresas que reciban subvenciones, ayudas o contratos públicos que cumplan el convenio sectorial de referencia y que la diferencia entre la retribución más alta y la más baja no supere la ratio que fije la ley."
  },
  {
   "id": "fa-0353",
   "partido": "fa",
-  "orden": 353,
+  "orden": 354,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -19436,7 +19450,7 @@
  {
   "id": "fa-0354",
   "partido": "fa",
-  "orden": 354,
+  "orden": 355,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -19450,7 +19464,7 @@
  {
   "id": "fa-0355",
   "partido": "fa",
-  "orden": 355,
+  "orden": 356,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -19464,7 +19478,7 @@
  {
   "id": "fa-0356",
   "partido": "fa",
-  "orden": 356,
+  "orden": 357,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -19478,7 +19492,7 @@
  {
   "id": "fa-0357",
   "partido": "fa",
-  "orden": 357,
+  "orden": 358,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -19492,7 +19506,7 @@
  {
   "id": "fa-0358",
   "partido": "fa",
-  "orden": 358,
+  "orden": 359,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -19506,7 +19520,7 @@
  {
   "id": "fa-0359",
   "partido": "fa",
-  "orden": 359,
+  "orden": 360,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -19520,7 +19534,7 @@
  {
   "id": "fa-0360",
   "partido": "fa",
-  "orden": 360,
+  "orden": 361,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -19534,7 +19548,7 @@
  {
   "id": "fa-0361",
   "partido": "fa",
-  "orden": 361,
+  "orden": 362,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -19546,20 +19560,6 @@
   "texto": "- Haremos de la introducción de sistemas de inteligencia artificial una materia de negociación obligatoria, siguiendo el proceso del Acuerdo marco europeo sobre digitalización de 2020, con comisiones paritarias de algoritmos en los convenios."
  },
  {
-  "id": "fa-0362",
-  "partido": "fa",
-  "orden": 362,
-  "tipo": "medida",
-  "numero": null,
-  "ruta": [
-   "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
-  ],
-  "pagina": 52,
-  "palabras": 8,
-  "texto": "- Despido, contratación y protección a los trabajadores"
- },
- {
   "id": "fa-0363",
   "partido": "fa",
   "orden": 363,
@@ -19567,9 +19567,10 @@
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
+   "4.1. Salarios que deben crecer, más tiempo para la vida",
+   "Despido, contratación y protección a los trabajadores"
   ],
-  "pagina": 52,
+  "pagina": 53,
   "palabras": 58,
   "texto": "- Despido reparador y disuasorio: Reformaremos la indemnización por despido improcedente para que repare el daño real causado a la persona trabajadora y disuada de los despidos injustificados, en línea con el artículo 24 de la Carta Social Europea revisada y con lo concluido por el Comité Europeo de Derechos Sociales sobre el sistema español de indemnización tasada."
  },
@@ -19581,7 +19582,8 @@
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
+   "4.1. Salarios que deben crecer, más tiempo para la vida",
+   "Despido, contratación y protección a los trabajadores"
   ],
   "pagina": 53,
   "palabras": 45,
@@ -19595,7 +19597,8 @@
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
+   "4.1. Salarios que deben crecer, más tiempo para la vida",
+   "Despido, contratación y protección a los trabajadores"
   ],
   "pagina": 53,
   "palabras": 39,
@@ -19609,7 +19612,8 @@
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
+   "4.1. Salarios que deben crecer, más tiempo para la vida",
+   "Despido, contratación y protección a los trabajadores"
   ],
   "pagina": 53,
   "palabras": 48,
@@ -19623,7 +19627,8 @@
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
+   "4.1. Salarios que deben crecer, más tiempo para la vida",
+   "Despido, contratación y protección a los trabajadores"
   ],
   "pagina": 53,
   "palabras": 25,
@@ -19637,7 +19642,8 @@
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
+   "4.1. Salarios que deben crecer, más tiempo para la vida",
+   "Despido, contratación y protección a los trabajadores"
   ],
   "pagina": 53,
   "palabras": 48,
@@ -19651,7 +19657,8 @@
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
+   "4.1. Salarios que deben crecer, más tiempo para la vida",
+   "Despido, contratación y protección a los trabajadores"
   ],
   "pagina": 53,
   "palabras": 31,
@@ -19698,7 +19705,7 @@
    "4.1. Salarios que deben crecer, más tiempo para la vida",
    "Protección por desempleo e inserción laboral"
   ],
-  "pagina": 53,
+  "pagina": 54,
   "palabras": 129,
   "texto": "- Estableceremos como objetivo central de la política económica que la tasa de paro converja con la media europea y que existan suficientes empleos disponibles para las personas que deseen trabajar. A pesar de que la reforma laboral ha dado lugar a las cifras más altas de personas trabajando y de empleo estable, España tiene que enfrentar ahora el desafío de eliminar otra anomalía histórica: la de tener una tasa de paro muy superior a la media europea. El objetivo de la legislatura será converger con esta tasa de paro, que se sitúa en el 7 %, y alcanzar una tasa de empleo superior al 70 %. Es posible, si se pone en marcha una estrategia integrada de políticas económicas y políticas de empleo orientadas plenamente a este objetivo."
  },
@@ -19848,7 +19855,7 @@
    "4.1. Salarios que deben crecer, más tiempo para la vida",
    "Protección por desempleo e inserción laboral"
   ],
-  "pagina": 54,
+  "pagina": 55,
   "palabras": 34,
   "texto": "- Control exclusivo de bajas por la sanidad pública: Garantizaremos por ley que las altas, bajas y confirmaciones por contingencias comunes correspondan en exclusiva a la sanidad pública, rechazando ampliar competencias a las mutuas."
  },
@@ -19863,7 +19870,7 @@
    "4.1. Salarios que deben crecer, más tiempo para la vida",
    "Protección por desempleo e inserción laboral"
   ],
-  "pagina": 54,
+  "pagina": 55,
   "palabras": 35,
   "texto": "- Responsabilidad en subcontratación y acoso OIT 190: Responsabilidad de la empresa principal en la seguridad de toda la cadena de subcontratación y desarrollo de protocolos contra el acoso sexual y LGTBIfóbico (Convenio 190 OIT)."
  },
@@ -19878,7 +19885,7 @@
    "4.1. Salarios que deben crecer, más tiempo para la vida",
    "Protección por desempleo e inserción laboral"
   ],
-  "pagina": 54,
+  "pagina": 55,
   "palabras": 23,
   "texto": "- Garantizaremos que las prestaciones por accidente de trabajo y enfermedad profesional sean suficientes y adecuadas al salario real de la persona trabajadora."
  },
@@ -19913,30 +19920,15 @@
   "texto": "- Aumentaremos la protección de las personas trabajadoras frente a los riesgos climáticos desarrollando estándares laborales obligatorios para proteger a las personas trabajadoras frente a olas de calor y otros impactos, incluyendo adecuación de horarios, protocolos de hidratación, descanso y mecanismos de cese de actividad climática para autónomos y asalariados en alertas extremas."
  },
  {
-  "id": "fa-0387",
-  "partido": "fa",
-  "orden": 387,
-  "tipo": "texto",
-  "numero": null,
-  "ruta": [
-   "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
-  ],
-  "pagina": 55,
-  "palabras": 7,
-  "texto": "Teletrabajo, formación, prácticas y trabajo del hogar"
- },
- {
   "id": "fa-0388",
   "partido": "fa",
-  "orden": 388,
+  "orden": 387,
   "tipo": "medida",
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
+   "Teletrabajo, formación, prácticas y trabajo del hogar"
   ],
   "pagina": 55,
   "palabras": 27,
@@ -19945,13 +19937,13 @@
  {
   "id": "fa-0389",
   "partido": "fa",
-  "orden": 389,
+  "orden": 388,
   "tipo": "medida",
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
+   "Teletrabajo, formación, prácticas y trabajo del hogar"
   ],
   "pagina": 55,
   "palabras": 30,
@@ -19960,13 +19952,13 @@
  {
   "id": "fa-0390",
   "partido": "fa",
-  "orden": 390,
+  "orden": 389,
   "tipo": "medida",
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
+   "Teletrabajo, formación, prácticas y trabajo del hogar"
   ],
   "pagina": 55,
   "palabras": 23,
@@ -19975,13 +19967,13 @@
  {
   "id": "fa-0391",
   "partido": "fa",
-  "orden": 391,
+  "orden": 390,
   "tipo": "medida",
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
+   "Teletrabajo, formación, prácticas y trabajo del hogar"
   ],
   "pagina": 55,
   "palabras": 26,
@@ -19990,13 +19982,13 @@
  {
   "id": "fa-0392",
   "partido": "fa",
-  "orden": 392,
+  "orden": 391,
   "tipo": "texto",
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
+   "Teletrabajo, formación, prácticas y trabajo del hogar"
   ],
   "pagina": 55,
   "palabras": 12,
@@ -20005,37 +19997,37 @@
  {
   "id": "fa-0393",
   "partido": "fa",
-  "orden": 393,
+  "orden": 392,
   "tipo": "medida",
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
+   "Teletrabajo, formación, prácticas y trabajo del hogar"
   ],
-  "pagina": 55,
+  "pagina": 56,
   "palabras": 34,
   "texto": "- Implantación inmediata a 37,5 horas en 2026 y 35 horas en el sector público, prohibiendo la compensación mediante horas extraordinarias y exigiendo la subida proporcional del salario hora en contratos a tiempo parcial."
  },
  {
   "id": "fa-0394",
   "partido": "fa",
-  "orden": 394,
+  "orden": 393,
   "tipo": "medida",
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
+   "Teletrabajo, formación, prácticas y trabajo del hogar"
   ],
-  "pagina": 55,
+  "pagina": 56,
   "palabras": 70,
   "texto": "- Reduciremos la jornada laboral limitando el tiempo de trabajo efectivo de forma progresiva hasta las 32 horas semanales. Esta propuesta pretende una reducción y reparto equitativo del tiempo de trabajo, evitando situaciones de desempleo, subempleo y sobreexplotación, así como garantizar el derecho a un uso del tiempo marcado por las necesidades sociales y colectivas que haga realidad, con carácter general, el principio de adaptación del trabajo a la persona."
  },
  {
   "id": "fa-0395",
   "partido": "fa",
-  "orden": 395,
+  "orden": 394,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -20049,7 +20041,7 @@
  {
   "id": "fa-0396",
   "partido": "fa",
-  "orden": 396,
+  "orden": 395,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20063,7 +20055,7 @@
  {
   "id": "fa-0397",
   "partido": "fa",
-  "orden": 397,
+  "orden": 396,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20077,7 +20069,7 @@
  {
   "id": "fa-0398",
   "partido": "fa",
-  "orden": 398,
+  "orden": 397,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20091,7 +20083,7 @@
  {
   "id": "fa-0399",
   "partido": "fa",
-  "orden": 399,
+  "orden": 398,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20105,7 +20097,7 @@
  {
   "id": "fa-0400",
   "partido": "fa",
-  "orden": 400,
+  "orden": 399,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20119,7 +20111,7 @@
  {
   "id": "fa-0401",
   "partido": "fa",
-  "orden": 401,
+  "orden": 400,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -20133,7 +20125,7 @@
  {
   "id": "fa-0402",
   "partido": "fa",
-  "orden": 402,
+  "orden": 401,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20147,6 +20139,20 @@
  {
   "id": "fa-0403",
   "partido": "fa",
+  "orden": 402,
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "04. Salarios y pensiones dignos y precios asequibles",
+   "4.2. Precios asequibles y control de márgenes"
+  ],
+  "pagina": 57,
+  "palabras": 34,
+  "texto": "- Auditoría pública de costes de generación eléctrica: Ejecutaremos una auditoría pública sobre los costes reales de cada una de las tecnologías de generación eléctrica en España para fijar retribuciones basadas en costes reales."
+ },
+ {
+  "id": "fa-0404",
+  "partido": "fa",
   "orden": 403,
   "tipo": "medida",
   "numero": null,
@@ -20154,28 +20160,14 @@
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.2. Precios asequibles y control de márgenes"
   ],
-  "pagina": 56,
-  "palabras": 34,
-  "texto": "- Auditoría pública de costes de generación eléctrica: Ejecutaremos una auditoría pública sobre los costes reales de cada una de las tecnologías de generación eléctrica en España para fijar retribuciones basadas en costes reales."
- },
- {
-  "id": "fa-0404",
-  "partido": "fa",
-  "orden": 404,
-  "tipo": "medida",
-  "numero": null,
-  "ruta": [
-   "04. Salarios y pensiones dignos y precios asequibles",
-   "4.2. Precios asequibles y control de márgenes"
-  ],
-  "pagina": 56,
+  "pagina": 57,
   "palabras": 46,
   "texto": "- Reforma de la Ley del Sistema Eléctrico y fin del sistema marginalista: Modificación legislativa para excluir a las tecnologías nuclear e hidroeléctrica del sistema marginalista de fijación de precios, fijando un precio máximo retributivo para ambas y eliminando los beneficios caídos del cielo (windfall profits)."
  },
  {
   "id": "fa-0405",
   "partido": "fa",
-  "orden": 405,
+  "orden": 404,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -20189,7 +20181,7 @@
  {
   "id": "fa-0406",
   "partido": "fa",
-  "orden": 406,
+  "orden": 405,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20203,7 +20195,7 @@
  {
   "id": "fa-0407",
   "partido": "fa",
-  "orden": 407,
+  "orden": 406,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20217,7 +20209,7 @@
  {
   "id": "fa-0408",
   "partido": "fa",
-  "orden": 408,
+  "orden": 407,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20231,7 +20223,7 @@
  {
   "id": "fa-0409",
   "partido": "fa",
-  "orden": 409,
+  "orden": 408,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20245,7 +20237,7 @@
  {
   "id": "fa-0410",
   "partido": "fa",
-  "orden": 410,
+  "orden": 409,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20259,7 +20251,7 @@
  {
   "id": "fa-0411",
   "partido": "fa",
-  "orden": 411,
+  "orden": 410,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -20273,7 +20265,7 @@
  {
   "id": "fa-0412",
   "partido": "fa",
-  "orden": 412,
+  "orden": 411,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20287,19 +20279,33 @@
  {
   "id": "fa-0413",
   "partido": "fa",
-  "orden": 413,
+  "orden": 412,
   "tipo": "texto",
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.3. Pensiones públicas dignas"
   ],
-  "pagina": 57,
+  "pagina": 58,
   "palabras": 19,
   "texto": "Reducir edad de jubilación y eliminar la penalización por jubilación anticipada a quienes han cotizado más de 40 años"
  },
  {
   "id": "fa-0414",
+  "partido": "fa",
+  "orden": 413,
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "04. Salarios y pensiones dignos y precios asequibles",
+   "4.3. Pensiones públicas dignas"
+  ],
+  "pagina": 58,
+  "palabras": 24,
+  "texto": "- Devolveremos la edad de jubilación a los 65 años, que nos fue arrebatada sin diálogo ni justificación en la reforma realizada en 2011."
+ },
+ {
+  "id": "fa-0415",
   "partido": "fa",
   "orden": 414,
   "tipo": "medida",
@@ -20308,28 +20314,14 @@
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.3. Pensiones públicas dignas"
   ],
-  "pagina": 57,
-  "palabras": 24,
-  "texto": "- Devolveremos la edad de jubilación a los 65 años, que nos fue arrebatada sin diálogo ni justificación en la reforma realizada en 2011."
- },
- {
-  "id": "fa-0415",
-  "partido": "fa",
-  "orden": 415,
-  "tipo": "medida",
-  "numero": null,
-  "ruta": [
-   "04. Salarios y pensiones dignos y precios asequibles",
-   "4.3. Pensiones públicas dignas"
-  ],
-  "pagina": 57,
+  "pagina": 58,
   "palabras": 44,
   "texto": "- Reduciremos la edad de jubilación en determinados oficios y profesiones por su especial penosidad. Construcción, limpieza, ayuda a domicilio, camareras de piso y la pesca deben poder acceder a los 60 años por su especial esfuerzo físico y el elevado riesgo de siniestralidad."
  },
  {
   "id": "fa-0416",
   "partido": "fa",
-  "orden": 416,
+  "orden": 415,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20343,7 +20335,7 @@
  {
   "id": "fa-0417",
   "partido": "fa",
-  "orden": 417,
+  "orden": 416,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -20357,7 +20349,7 @@
  {
   "id": "fa-0418",
   "partido": "fa",
-  "orden": 418,
+  "orden": 417,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20371,7 +20363,7 @@
  {
   "id": "fa-0419",
   "partido": "fa",
-  "orden": 419,
+  "orden": 418,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20385,7 +20377,7 @@
  {
   "id": "fa-0420",
   "partido": "fa",
-  "orden": 420,
+  "orden": 419,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20399,7 +20391,7 @@
  {
   "id": "fa-0421",
   "partido": "fa",
-  "orden": 421,
+  "orden": 420,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20413,7 +20405,7 @@
  {
   "id": "fa-0422",
   "partido": "fa",
-  "orden": 422,
+  "orden": 421,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20427,7 +20419,7 @@
  {
   "id": "fa-0423",
   "partido": "fa",
-  "orden": 423,
+  "orden": 422,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20441,7 +20433,7 @@
  {
   "id": "fa-0424",
   "partido": "fa",
-  "orden": 424,
+  "orden": 423,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20455,7 +20447,7 @@
  {
   "id": "fa-0425",
   "partido": "fa",
-  "orden": 425,
+  "orden": 424,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20469,7 +20461,7 @@
  {
   "id": "fa-0426",
   "partido": "fa",
-  "orden": 426,
+  "orden": 425,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20483,7 +20475,7 @@
  {
   "id": "fa-0427",
   "partido": "fa",
-  "orden": 427,
+  "orden": 426,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20497,7 +20489,7 @@
  {
   "id": "fa-0428",
   "partido": "fa",
-  "orden": 428,
+  "orden": 427,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20511,7 +20503,7 @@
  {
   "id": "fa-0429",
   "partido": "fa",
-  "orden": 429,
+  "orden": 428,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20525,7 +20517,7 @@
  {
   "id": "fa-0430",
   "partido": "fa",
-  "orden": 430,
+  "orden": 429,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20539,7 +20531,7 @@
  {
   "id": "fa-0431",
   "partido": "fa",
-  "orden": 431,
+  "orden": 430,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20553,7 +20545,7 @@
  {
   "id": "fa-0432",
   "partido": "fa",
-  "orden": 432,
+  "orden": 431,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20567,7 +20559,7 @@
  {
   "id": "fa-0433",
   "partido": "fa",
-  "orden": 433,
+  "orden": 432,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20581,7 +20573,7 @@
  {
   "id": "fa-0434",
   "partido": "fa",
-  "orden": 434,
+  "orden": 433,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -20595,7 +20587,7 @@
  {
   "id": "fa-0435",
   "partido": "fa",
-  "orden": 435,
+  "orden": 434,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20609,7 +20601,7 @@
  {
   "id": "fa-0436",
   "partido": "fa",
-  "orden": 436,
+  "orden": 435,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20623,7 +20615,7 @@
  {
   "id": "fa-0437",
   "partido": "fa",
-  "orden": 437,
+  "orden": 436,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20637,7 +20629,7 @@
  {
   "id": "fa-0438",
   "partido": "fa",
-  "orden": 438,
+  "orden": 437,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20651,7 +20643,7 @@
  {
   "id": "fa-0439",
   "partido": "fa",
-  "orden": 439,
+  "orden": 438,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20665,7 +20657,7 @@
  {
   "id": "fa-0440",
   "partido": "fa",
-  "orden": 440,
+  "orden": 439,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20679,7 +20671,7 @@
  {
   "id": "fa-0441",
   "partido": "fa",
-  "orden": 441,
+  "orden": 440,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -20693,7 +20685,7 @@
  {
   "id": "fa-0442",
   "partido": "fa",
-  "orden": 442,
+  "orden": 441,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20707,7 +20699,7 @@
  {
   "id": "fa-0443",
   "partido": "fa",
-  "orden": 443,
+  "orden": 442,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20721,7 +20713,7 @@
  {
   "id": "fa-0444",
   "partido": "fa",
-  "orden": 444,
+  "orden": 443,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20735,7 +20727,7 @@
  {
   "id": "fa-0445",
   "partido": "fa",
-  "orden": 445,
+  "orden": 444,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20749,7 +20741,7 @@
  {
   "id": "fa-0446",
   "partido": "fa",
-  "orden": 446,
+  "orden": 445,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -20763,7 +20755,7 @@
  {
   "id": "fa-0447",
   "partido": "fa",
-  "orden": 447,
+  "orden": 446,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20777,7 +20769,7 @@
  {
   "id": "fa-0448",
   "partido": "fa",
-  "orden": 448,
+  "orden": 447,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20791,7 +20783,7 @@
  {
   "id": "fa-0449",
   "partido": "fa",
-  "orden": 449,
+  "orden": 448,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20805,7 +20797,7 @@
  {
   "id": "fa-0450",
   "partido": "fa",
-  "orden": 450,
+  "orden": 449,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20819,7 +20811,7 @@
  {
   "id": "fa-0451",
   "partido": "fa",
-  "orden": 451,
+  "orden": 450,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20833,7 +20825,7 @@
  {
   "id": "fa-0452",
   "partido": "fa",
-  "orden": 452,
+  "orden": 451,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20847,7 +20839,7 @@
  {
   "id": "fa-0453",
   "partido": "fa",
-  "orden": 453,
+  "orden": 452,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20861,7 +20853,7 @@
  {
   "id": "fa-0454",
   "partido": "fa",
-  "orden": 454,
+  "orden": 453,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20875,7 +20867,7 @@
  {
   "id": "fa-0455",
   "partido": "fa",
-  "orden": 455,
+  "orden": 454,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20889,7 +20881,7 @@
  {
   "id": "fa-0456",
   "partido": "fa",
-  "orden": 456,
+  "orden": 455,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20903,7 +20895,7 @@
  {
   "id": "fa-0457",
   "partido": "fa",
-  "orden": 457,
+  "orden": 456,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20917,7 +20909,7 @@
  {
   "id": "fa-0458",
   "partido": "fa",
-  "orden": 458,
+  "orden": 457,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20931,7 +20923,7 @@
  {
   "id": "fa-0459",
   "partido": "fa",
-  "orden": 459,
+  "orden": 458,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20945,7 +20937,7 @@
  {
   "id": "fa-0460",
   "partido": "fa",
-  "orden": 460,
+  "orden": 459,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20959,7 +20951,7 @@
  {
   "id": "fa-0461",
   "partido": "fa",
-  "orden": 461,
+  "orden": 460,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -20973,7 +20965,7 @@
  {
   "id": "fa-0462",
   "partido": "fa",
-  "orden": 462,
+  "orden": 461,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -20987,7 +20979,7 @@
  {
   "id": "fa-0463",
   "partido": "fa",
-  "orden": 463,
+  "orden": 462,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21001,7 +20993,7 @@
  {
   "id": "fa-0464",
   "partido": "fa",
-  "orden": 464,
+  "orden": 463,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21015,7 +21007,7 @@
  {
   "id": "fa-0465",
   "partido": "fa",
-  "orden": 465,
+  "orden": 464,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21029,7 +21021,7 @@
  {
   "id": "fa-0466",
   "partido": "fa",
-  "orden": 466,
+  "orden": 465,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21043,7 +21035,7 @@
  {
   "id": "fa-0467",
   "partido": "fa",
-  "orden": 467,
+  "orden": 466,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -21057,7 +21049,7 @@
  {
   "id": "fa-0468",
   "partido": "fa",
-  "orden": 468,
+  "orden": 467,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21071,7 +21063,7 @@
  {
   "id": "fa-0469",
   "partido": "fa",
-  "orden": 469,
+  "orden": 468,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21085,7 +21077,7 @@
  {
   "id": "fa-0470",
   "partido": "fa",
-  "orden": 470,
+  "orden": 469,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21099,7 +21091,7 @@
  {
   "id": "fa-0471",
   "partido": "fa",
-  "orden": 471,
+  "orden": 470,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21113,7 +21105,7 @@
  {
   "id": "fa-0472",
   "partido": "fa",
-  "orden": 472,
+  "orden": 471,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21127,7 +21119,7 @@
  {
   "id": "fa-0473",
   "partido": "fa",
-  "orden": 473,
+  "orden": 472,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21141,7 +21133,7 @@
  {
   "id": "fa-0474",
   "partido": "fa",
-  "orden": 474,
+  "orden": 473,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21155,7 +21147,7 @@
  {
   "id": "fa-0475",
   "partido": "fa",
-  "orden": 475,
+  "orden": 474,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21170,7 +21162,7 @@
  {
   "id": "fa-0476",
   "partido": "fa",
-  "orden": 476,
+  "orden": 475,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21185,7 +21177,7 @@
  {
   "id": "fa-0477",
   "partido": "fa",
-  "orden": 477,
+  "orden": 476,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21200,7 +21192,7 @@
  {
   "id": "fa-0478",
   "partido": "fa",
-  "orden": 478,
+  "orden": 477,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21215,7 +21207,7 @@
  {
   "id": "fa-0479",
   "partido": "fa",
-  "orden": 479,
+  "orden": 478,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21230,7 +21222,7 @@
  {
   "id": "fa-0480",
   "partido": "fa",
-  "orden": 480,
+  "orden": 479,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21245,7 +21237,7 @@
  {
   "id": "fa-0481",
   "partido": "fa",
-  "orden": 481,
+  "orden": 480,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21260,7 +21252,7 @@
  {
   "id": "fa-0482",
   "partido": "fa",
-  "orden": 482,
+  "orden": 481,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -21275,7 +21267,7 @@
  {
   "id": "fa-0483",
   "partido": "fa",
-  "orden": 483,
+  "orden": 482,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21290,7 +21282,7 @@
  {
   "id": "fa-0484",
   "partido": "fa",
-  "orden": 484,
+  "orden": 483,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21305,7 +21297,7 @@
  {
   "id": "fa-0485",
   "partido": "fa",
-  "orden": 485,
+  "orden": 484,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21320,7 +21312,7 @@
  {
   "id": "fa-0486",
   "partido": "fa",
-  "orden": 486,
+  "orden": 485,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21335,7 +21327,7 @@
  {
   "id": "fa-0487",
   "partido": "fa",
-  "orden": 487,
+  "orden": 486,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21350,7 +21342,7 @@
  {
   "id": "fa-0488",
   "partido": "fa",
-  "orden": 488,
+  "orden": 487,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21365,7 +21357,7 @@
  {
   "id": "fa-0489",
   "partido": "fa",
-  "orden": 489,
+  "orden": 488,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21380,7 +21372,7 @@
  {
   "id": "fa-0490",
   "partido": "fa",
-  "orden": 490,
+  "orden": 489,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21395,7 +21387,7 @@
  {
   "id": "fa-0491",
   "partido": "fa",
-  "orden": 491,
+  "orden": 490,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21410,7 +21402,7 @@
  {
   "id": "fa-0492",
   "partido": "fa",
-  "orden": 492,
+  "orden": 491,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21425,7 +21417,7 @@
  {
   "id": "fa-0493",
   "partido": "fa",
-  "orden": 493,
+  "orden": 492,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21440,7 +21432,7 @@
  {
   "id": "fa-0494",
   "partido": "fa",
-  "orden": 494,
+  "orden": 493,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21455,7 +21447,7 @@
  {
   "id": "fa-0495",
   "partido": "fa",
-  "orden": 495,
+  "orden": 494,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21470,7 +21462,7 @@
  {
   "id": "fa-0496",
   "partido": "fa",
-  "orden": 496,
+  "orden": 495,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21484,7 +21476,7 @@
  {
   "id": "fa-0497",
   "partido": "fa",
-  "orden": 497,
+  "orden": 496,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21498,7 +21490,7 @@
  {
   "id": "fa-0498",
   "partido": "fa",
-  "orden": 498,
+  "orden": 497,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21512,7 +21504,7 @@
  {
   "id": "fa-0499",
   "partido": "fa",
-  "orden": 499,
+  "orden": 498,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21526,7 +21518,7 @@
  {
   "id": "fa-0500",
   "partido": "fa",
-  "orden": 500,
+  "orden": 499,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21540,7 +21532,7 @@
  {
   "id": "fa-0501",
   "partido": "fa",
-  "orden": 501,
+  "orden": 500,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21554,7 +21546,7 @@
  {
   "id": "fa-0502",
   "partido": "fa",
-  "orden": 502,
+  "orden": 501,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21568,7 +21560,7 @@
  {
   "id": "fa-0503",
   "partido": "fa",
-  "orden": 503,
+  "orden": 502,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21582,7 +21574,7 @@
  {
   "id": "fa-0504",
   "partido": "fa",
-  "orden": 504,
+  "orden": 503,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21596,7 +21588,7 @@
  {
   "id": "fa-0505",
   "partido": "fa",
-  "orden": 505,
+  "orden": 504,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21610,7 +21602,7 @@
  {
   "id": "fa-0506",
   "partido": "fa",
-  "orden": 506,
+  "orden": 505,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21624,7 +21616,7 @@
  {
   "id": "fa-0507",
   "partido": "fa",
-  "orden": 507,
+  "orden": 506,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21638,7 +21630,7 @@
  {
   "id": "fa-0508",
   "partido": "fa",
-  "orden": 508,
+  "orden": 507,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21652,7 +21644,7 @@
  {
   "id": "fa-0509",
   "partido": "fa",
-  "orden": 509,
+  "orden": 508,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21666,7 +21658,7 @@
  {
   "id": "fa-0510",
   "partido": "fa",
-  "orden": 510,
+  "orden": 509,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21680,7 +21672,7 @@
  {
   "id": "fa-0511",
   "partido": "fa",
-  "orden": 511,
+  "orden": 510,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21694,7 +21686,7 @@
  {
   "id": "fa-0512",
   "partido": "fa",
-  "orden": 512,
+  "orden": 511,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21708,7 +21700,7 @@
  {
   "id": "fa-0513",
   "partido": "fa",
-  "orden": 513,
+  "orden": 512,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21722,7 +21714,7 @@
  {
   "id": "fa-0514",
   "partido": "fa",
-  "orden": 514,
+  "orden": 513,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21736,7 +21728,7 @@
  {
   "id": "fa-0515",
   "partido": "fa",
-  "orden": 515,
+  "orden": 514,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21750,7 +21742,7 @@
  {
   "id": "fa-0516",
   "partido": "fa",
-  "orden": 516,
+  "orden": 515,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21764,7 +21756,7 @@
  {
   "id": "fa-0517",
   "partido": "fa",
-  "orden": 517,
+  "orden": 516,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21778,7 +21770,7 @@
  {
   "id": "fa-0518",
   "partido": "fa",
-  "orden": 518,
+  "orden": 517,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -21792,7 +21784,7 @@
  {
   "id": "fa-0519",
   "partido": "fa",
-  "orden": 519,
+  "orden": 518,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21806,7 +21798,7 @@
  {
   "id": "fa-0520",
   "partido": "fa",
-  "orden": 520,
+  "orden": 519,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21820,7 +21812,7 @@
  {
   "id": "fa-0521",
   "partido": "fa",
-  "orden": 521,
+  "orden": 520,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21834,7 +21826,7 @@
  {
   "id": "fa-0522",
   "partido": "fa",
-  "orden": 522,
+  "orden": 521,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21848,7 +21840,7 @@
  {
   "id": "fa-0523",
   "partido": "fa",
-  "orden": 523,
+  "orden": 522,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21862,7 +21854,7 @@
  {
   "id": "fa-0524",
   "partido": "fa",
-  "orden": 524,
+  "orden": 523,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21876,7 +21868,7 @@
  {
   "id": "fa-0525",
   "partido": "fa",
-  "orden": 525,
+  "orden": 524,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21890,7 +21882,7 @@
  {
   "id": "fa-0526",
   "partido": "fa",
-  "orden": 526,
+  "orden": 525,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21904,7 +21896,7 @@
  {
   "id": "fa-0527",
   "partido": "fa",
-  "orden": 527,
+  "orden": 526,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21918,7 +21910,7 @@
  {
   "id": "fa-0528",
   "partido": "fa",
-  "orden": 528,
+  "orden": 527,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21932,7 +21924,7 @@
  {
   "id": "fa-0529",
   "partido": "fa",
-  "orden": 529,
+  "orden": 528,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21946,7 +21938,7 @@
  {
   "id": "fa-0530",
   "partido": "fa",
-  "orden": 530,
+  "orden": 529,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21960,7 +21952,7 @@
  {
   "id": "fa-0531",
   "partido": "fa",
-  "orden": 531,
+  "orden": 530,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21974,7 +21966,7 @@
  {
   "id": "fa-0532",
   "partido": "fa",
-  "orden": 532,
+  "orden": 531,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -21988,7 +21980,7 @@
  {
   "id": "fa-0533",
   "partido": "fa",
-  "orden": 533,
+  "orden": 532,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22002,7 +21994,7 @@
  {
   "id": "fa-0534",
   "partido": "fa",
-  "orden": 534,
+  "orden": 533,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22016,7 +22008,7 @@
  {
   "id": "fa-0535",
   "partido": "fa",
-  "orden": 535,
+  "orden": 534,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22030,7 +22022,7 @@
  {
   "id": "fa-0536",
   "partido": "fa",
-  "orden": 536,
+  "orden": 535,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22044,7 +22036,7 @@
  {
   "id": "fa-0537",
   "partido": "fa",
-  "orden": 537,
+  "orden": 536,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22058,7 +22050,7 @@
  {
   "id": "fa-0538",
   "partido": "fa",
-  "orden": 538,
+  "orden": 537,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22072,7 +22064,7 @@
  {
   "id": "fa-0539",
   "partido": "fa",
-  "orden": 539,
+  "orden": 538,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22086,7 +22078,7 @@
  {
   "id": "fa-0540",
   "partido": "fa",
-  "orden": 540,
+  "orden": 539,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22100,7 +22092,7 @@
  {
   "id": "fa-0541",
   "partido": "fa",
-  "orden": 541,
+  "orden": 540,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22114,7 +22106,7 @@
  {
   "id": "fa-0542",
   "partido": "fa",
-  "orden": 542,
+  "orden": 541,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22128,7 +22120,7 @@
  {
   "id": "fa-0543",
   "partido": "fa",
-  "orden": 543,
+  "orden": 542,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -22142,7 +22134,7 @@
  {
   "id": "fa-0544",
   "partido": "fa",
-  "orden": 544,
+  "orden": 543,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22156,7 +22148,7 @@
  {
   "id": "fa-0545",
   "partido": "fa",
-  "orden": 545,
+  "orden": 544,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22170,7 +22162,7 @@
  {
   "id": "fa-0546",
   "partido": "fa",
-  "orden": 546,
+  "orden": 545,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22184,7 +22176,7 @@
  {
   "id": "fa-0547",
   "partido": "fa",
-  "orden": 547,
+  "orden": 546,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22198,7 +22190,7 @@
  {
   "id": "fa-0548",
   "partido": "fa",
-  "orden": 548,
+  "orden": 547,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22212,7 +22204,7 @@
  {
   "id": "fa-0549",
   "partido": "fa",
-  "orden": 549,
+  "orden": 548,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -22226,7 +22218,7 @@
  {
   "id": "fa-0550",
   "partido": "fa",
-  "orden": 550,
+  "orden": 549,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22240,7 +22232,7 @@
  {
   "id": "fa-0551",
   "partido": "fa",
-  "orden": 551,
+  "orden": 550,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22254,7 +22246,7 @@
  {
   "id": "fa-0552",
   "partido": "fa",
-  "orden": 552,
+  "orden": 551,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -22268,7 +22260,7 @@
  {
   "id": "fa-0553",
   "partido": "fa",
-  "orden": 553,
+  "orden": 552,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22282,7 +22274,7 @@
  {
   "id": "fa-0554",
   "partido": "fa",
-  "orden": 554,
+  "orden": 553,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22296,7 +22288,7 @@
  {
   "id": "fa-0555",
   "partido": "fa",
-  "orden": 555,
+  "orden": 554,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22310,7 +22302,7 @@
  {
   "id": "fa-0556",
   "partido": "fa",
-  "orden": 556,
+  "orden": 555,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22324,7 +22316,7 @@
  {
   "id": "fa-0557",
   "partido": "fa",
-  "orden": 557,
+  "orden": 556,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22338,7 +22330,7 @@
  {
   "id": "fa-0558",
   "partido": "fa",
-  "orden": 558,
+  "orden": 557,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22352,7 +22344,7 @@
  {
   "id": "fa-0559",
   "partido": "fa",
-  "orden": 559,
+  "orden": 558,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -22366,7 +22358,7 @@
  {
   "id": "fa-0560",
   "partido": "fa",
-  "orden": 560,
+  "orden": 559,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22380,7 +22372,7 @@
  {
   "id": "fa-0561",
   "partido": "fa",
-  "orden": 561,
+  "orden": 560,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22394,7 +22386,7 @@
  {
   "id": "fa-0562",
   "partido": "fa",
-  "orden": 562,
+  "orden": 561,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -22408,7 +22400,7 @@
  {
   "id": "fa-0563",
   "partido": "fa",
-  "orden": 563,
+  "orden": 562,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22422,7 +22414,7 @@
  {
   "id": "fa-0564",
   "partido": "fa",
-  "orden": 564,
+  "orden": 563,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22436,7 +22428,7 @@
  {
   "id": "fa-0565",
   "partido": "fa",
-  "orden": 565,
+  "orden": 564,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -22450,7 +22442,7 @@
  {
   "id": "fa-0566",
   "partido": "fa",
-  "orden": 566,
+  "orden": 565,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22464,7 +22456,7 @@
  {
   "id": "fa-0567",
   "partido": "fa",
-  "orden": 567,
+  "orden": 566,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22478,7 +22470,7 @@
  {
   "id": "fa-0568",
   "partido": "fa",
-  "orden": 568,
+  "orden": 567,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -22492,7 +22484,7 @@
  {
   "id": "fa-0569",
   "partido": "fa",
-  "orden": 569,
+  "orden": 568,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22506,7 +22498,7 @@
  {
   "id": "fa-0570",
   "partido": "fa",
-  "orden": 570,
+  "orden": 569,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22520,7 +22512,7 @@
  {
   "id": "fa-0571",
   "partido": "fa",
-  "orden": 571,
+  "orden": 570,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22534,7 +22526,7 @@
  {
   "id": "fa-0572",
   "partido": "fa",
-  "orden": 572,
+  "orden": 571,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22548,7 +22540,7 @@
  {
   "id": "fa-0573",
   "partido": "fa",
-  "orden": 573,
+  "orden": 572,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22562,7 +22554,7 @@
  {
   "id": "fa-0574",
   "partido": "fa",
-  "orden": 574,
+  "orden": 573,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22576,7 +22568,7 @@
  {
   "id": "fa-0575",
   "partido": "fa",
-  "orden": 575,
+  "orden": 574,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22590,7 +22582,7 @@
  {
   "id": "fa-0576",
   "partido": "fa",
-  "orden": 576,
+  "orden": 575,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22604,7 +22596,7 @@
  {
   "id": "fa-0577",
   "partido": "fa",
-  "orden": 577,
+  "orden": 576,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22618,7 +22610,7 @@
  {
   "id": "fa-0578",
   "partido": "fa",
-  "orden": 578,
+  "orden": 577,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22632,7 +22624,7 @@
  {
   "id": "fa-0579",
   "partido": "fa",
-  "orden": 579,
+  "orden": 578,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22646,7 +22638,7 @@
  {
   "id": "fa-0580",
   "partido": "fa",
-  "orden": 580,
+  "orden": 579,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22660,7 +22652,7 @@
  {
   "id": "fa-0581",
   "partido": "fa",
-  "orden": 581,
+  "orden": 580,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22674,7 +22666,7 @@
  {
   "id": "fa-0582",
   "partido": "fa",
-  "orden": 582,
+  "orden": 581,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -22688,7 +22680,7 @@
  {
   "id": "fa-0583",
   "partido": "fa",
-  "orden": 583,
+  "orden": 582,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22702,7 +22694,7 @@
  {
   "id": "fa-0584",
   "partido": "fa",
-  "orden": 584,
+  "orden": 583,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -22716,7 +22708,7 @@
  {
   "id": "fa-0585",
   "partido": "fa",
-  "orden": 585,
+  "orden": 584,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22730,7 +22722,7 @@
  {
   "id": "fa-0586",
   "partido": "fa",
-  "orden": 586,
+  "orden": 585,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22744,7 +22736,7 @@
  {
   "id": "fa-0587",
   "partido": "fa",
-  "orden": 587,
+  "orden": 586,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -22758,7 +22750,7 @@
  {
   "id": "fa-0588",
   "partido": "fa",
-  "orden": 588,
+  "orden": 587,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22772,7 +22764,7 @@
  {
   "id": "fa-0589",
   "partido": "fa",
-  "orden": 589,
+  "orden": 588,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22786,7 +22778,7 @@
  {
   "id": "fa-0590",
   "partido": "fa",
-  "orden": 590,
+  "orden": 589,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22800,7 +22792,7 @@
  {
   "id": "fa-0591",
   "partido": "fa",
-  "orden": 591,
+  "orden": 590,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22814,7 +22806,7 @@
  {
   "id": "fa-0592",
   "partido": "fa",
-  "orden": 592,
+  "orden": 591,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22828,7 +22820,7 @@
  {
   "id": "fa-0593",
   "partido": "fa",
-  "orden": 593,
+  "orden": 592,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22842,7 +22834,7 @@
  {
   "id": "fa-0594",
   "partido": "fa",
-  "orden": 594,
+  "orden": 593,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22856,7 +22848,7 @@
  {
   "id": "fa-0595",
   "partido": "fa",
-  "orden": 595,
+  "orden": 594,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22871,7 +22863,7 @@
  {
   "id": "fa-0596",
   "partido": "fa",
-  "orden": 596,
+  "orden": 595,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22886,7 +22878,7 @@
  {
   "id": "fa-0597",
   "partido": "fa",
-  "orden": 597,
+  "orden": 596,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22901,7 +22893,7 @@
  {
   "id": "fa-0598",
   "partido": "fa",
-  "orden": 598,
+  "orden": 597,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22916,7 +22908,7 @@
  {
   "id": "fa-0599",
   "partido": "fa",
-  "orden": 599,
+  "orden": 598,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22931,7 +22923,7 @@
  {
   "id": "fa-0600",
   "partido": "fa",
-  "orden": 600,
+  "orden": 599,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22946,7 +22938,7 @@
  {
   "id": "fa-0601",
   "partido": "fa",
-  "orden": 601,
+  "orden": 600,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22961,7 +22953,7 @@
  {
   "id": "fa-0602",
   "partido": "fa",
-  "orden": 602,
+  "orden": 601,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22976,7 +22968,7 @@
  {
   "id": "fa-0603",
   "partido": "fa",
-  "orden": 603,
+  "orden": 602,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -22991,7 +22983,7 @@
  {
   "id": "fa-0604",
   "partido": "fa",
-  "orden": 604,
+  "orden": 603,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23006,7 +22998,7 @@
  {
   "id": "fa-0605",
   "partido": "fa",
-  "orden": 605,
+  "orden": 604,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23021,7 +23013,7 @@
  {
   "id": "fa-0606",
   "partido": "fa",
-  "orden": 606,
+  "orden": 605,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23036,7 +23028,7 @@
  {
   "id": "fa-0607",
   "partido": "fa",
-  "orden": 607,
+  "orden": 606,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23051,7 +23043,7 @@
  {
   "id": "fa-0608",
   "partido": "fa",
-  "orden": 608,
+  "orden": 607,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23066,7 +23058,7 @@
  {
   "id": "fa-0609",
   "partido": "fa",
-  "orden": 609,
+  "orden": 608,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23081,7 +23073,7 @@
  {
   "id": "fa-0610",
   "partido": "fa",
-  "orden": 610,
+  "orden": 609,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23096,7 +23088,7 @@
  {
   "id": "fa-0611",
   "partido": "fa",
-  "orden": 611,
+  "orden": 610,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23111,7 +23103,7 @@
  {
   "id": "fa-0612",
   "partido": "fa",
-  "orden": 612,
+  "orden": 611,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23126,7 +23118,7 @@
  {
   "id": "fa-0613",
   "partido": "fa",
-  "orden": 613,
+  "orden": 612,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23141,7 +23133,7 @@
  {
   "id": "fa-0614",
   "partido": "fa",
-  "orden": 614,
+  "orden": 613,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23155,7 +23147,7 @@
  {
   "id": "fa-0615",
   "partido": "fa",
-  "orden": 615,
+  "orden": 614,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23169,7 +23161,7 @@
  {
   "id": "fa-0616",
   "partido": "fa",
-  "orden": 616,
+  "orden": 615,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23183,7 +23175,7 @@
  {
   "id": "fa-0617",
   "partido": "fa",
-  "orden": 617,
+  "orden": 616,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23197,7 +23189,7 @@
  {
   "id": "fa-0618",
   "partido": "fa",
-  "orden": 618,
+  "orden": 617,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23211,7 +23203,7 @@
  {
   "id": "fa-0619",
   "partido": "fa",
-  "orden": 619,
+  "orden": 618,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -23225,7 +23217,7 @@
  {
   "id": "fa-0620",
   "partido": "fa",
-  "orden": 620,
+  "orden": 619,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23239,7 +23231,7 @@
  {
   "id": "fa-0621",
   "partido": "fa",
-  "orden": 621,
+  "orden": 620,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23253,7 +23245,7 @@
  {
   "id": "fa-0622",
   "partido": "fa",
-  "orden": 622,
+  "orden": 621,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23267,7 +23259,7 @@
  {
   "id": "fa-0623",
   "partido": "fa",
-  "orden": 623,
+  "orden": 622,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23281,7 +23273,7 @@
  {
   "id": "fa-0624",
   "partido": "fa",
-  "orden": 624,
+  "orden": 623,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23295,7 +23287,7 @@
  {
   "id": "fa-0625",
   "partido": "fa",
-  "orden": 625,
+  "orden": 624,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23309,7 +23301,7 @@
  {
   "id": "fa-0626",
   "partido": "fa",
-  "orden": 626,
+  "orden": 625,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23323,7 +23315,7 @@
  {
   "id": "fa-0627",
   "partido": "fa",
-  "orden": 627,
+  "orden": 626,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23337,7 +23329,7 @@
  {
   "id": "fa-0628",
   "partido": "fa",
-  "orden": 628,
+  "orden": 627,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23351,7 +23343,7 @@
  {
   "id": "fa-0629",
   "partido": "fa",
-  "orden": 629,
+  "orden": 628,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23365,7 +23357,7 @@
  {
   "id": "fa-0630",
   "partido": "fa",
-  "orden": 630,
+  "orden": 629,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23379,7 +23371,7 @@
  {
   "id": "fa-0631",
   "partido": "fa",
-  "orden": 631,
+  "orden": 630,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23393,7 +23385,7 @@
  {
   "id": "fa-0632",
   "partido": "fa",
-  "orden": 632,
+  "orden": 631,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23407,7 +23399,7 @@
  {
   "id": "fa-0633",
   "partido": "fa",
-  "orden": 633,
+  "orden": 632,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23421,7 +23413,7 @@
  {
   "id": "fa-0634",
   "partido": "fa",
-  "orden": 634,
+  "orden": 633,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23435,7 +23427,7 @@
  {
   "id": "fa-0635",
   "partido": "fa",
-  "orden": 635,
+  "orden": 634,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23449,7 +23441,7 @@
  {
   "id": "fa-0636",
   "partido": "fa",
-  "orden": 636,
+  "orden": 635,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23463,7 +23455,7 @@
  {
   "id": "fa-0637",
   "partido": "fa",
-  "orden": 637,
+  "orden": 636,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23477,7 +23469,7 @@
  {
   "id": "fa-0638",
   "partido": "fa",
-  "orden": 638,
+  "orden": 637,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23491,7 +23483,7 @@
  {
   "id": "fa-0639",
   "partido": "fa",
-  "orden": 639,
+  "orden": 638,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23505,7 +23497,7 @@
  {
   "id": "fa-0640",
   "partido": "fa",
-  "orden": 640,
+  "orden": 639,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23519,7 +23511,7 @@
  {
   "id": "fa-0641",
   "partido": "fa",
-  "orden": 641,
+  "orden": 640,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23533,7 +23525,7 @@
  {
   "id": "fa-0642",
   "partido": "fa",
-  "orden": 642,
+  "orden": 641,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23547,7 +23539,7 @@
  {
   "id": "fa-0643",
   "partido": "fa",
-  "orden": 643,
+  "orden": 642,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23561,7 +23553,7 @@
  {
   "id": "fa-0644",
   "partido": "fa",
-  "orden": 644,
+  "orden": 643,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23575,7 +23567,7 @@
  {
   "id": "fa-0645",
   "partido": "fa",
-  "orden": 645,
+  "orden": 644,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23589,7 +23581,7 @@
  {
   "id": "fa-0646",
   "partido": "fa",
-  "orden": 646,
+  "orden": 645,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23603,7 +23595,7 @@
  {
   "id": "fa-0647",
   "partido": "fa",
-  "orden": 647,
+  "orden": 646,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23617,7 +23609,7 @@
  {
   "id": "fa-0648",
   "partido": "fa",
-  "orden": 648,
+  "orden": 647,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23631,7 +23623,7 @@
  {
   "id": "fa-0649",
   "partido": "fa",
-  "orden": 649,
+  "orden": 648,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23645,7 +23637,7 @@
  {
   "id": "fa-0650",
   "partido": "fa",
-  "orden": 650,
+  "orden": 649,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23654,12 +23646,12 @@
   ],
   "pagina": 92,
   "palabras": 63,
-  "texto": "- Transposición del IVA franquiciado y régimen simplificado: Transpondremos de inmediato la directiva europea del IVA franquiciado para autónomos y pequeñas empresas. Aquellos que facturen menos de 85.000 euros anuales quedarán exentos de liquidaciones periódicas y solo tendrán que presentar una declaración informativa anual. Estableceremos además un régimen de cotización adecuado y una tributación simplificada para autónomos y socios cooperativistas de rentas bajas."
+  "texto": "- Transposición del IVA franquiciado y régimen simplificado: Transpondremos de inmediato la directiva europea del IVA franquiciado para autónomos y pequeñas empresas. Aquellos que facturen menos de 85.000 euros anuales podrán optar por quedar exentos de liquidaciones periódicas y presentar una única declaración informativa anual en lugar de las trimestrales. Estableceremos además una tributación simplificada para autónomos y socios cooperativistas de rentas bajas."
  },
  {
   "id": "fa-0651",
   "partido": "fa",
-  "orden": 651,
+  "orden": 650,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23667,13 +23659,13 @@
    "8.1. Simplificación burocrática, digitalización, protección a las pymes y fiscalidad"
   ],
   "pagina": 92,
-  "palabras": 61,
-  "texto": "- Apoyaremos a las personas trabajadoras autónomas en situación de bajos ingresos con un régimen específico de cotización. Cuando los ingresos reales percibidos por la persona trabajadora autónoma sean inferiores al SMI anual por causas objetivas, tales como las condiciones del mercado o el inicio de actividad, se podrá acoger a una cotización fija bonificada sin pérdida de derechos de protección."
+  "palabras": 66,
+  "texto": "- Tarifa plana mientras se ingrese menos del SMI: Vincularemos la tarifa plana de 88 euros a los ingresos y no al tiempo. Hoy se pierde a los dos años; la mantendremos mientras los ingresos reales de la persona trabajadora autónoma sean inferiores al SMI anual, sin pérdida de derechos de protección, para que nadie empiece a pagar más antes de que su negocio sea sólido."
  },
  {
   "id": "fa-0652",
   "partido": "fa",
-  "orden": 652,
+  "orden": 651,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23687,7 +23679,7 @@
  {
   "id": "fa-0653",
   "partido": "fa",
-  "orden": 653,
+  "orden": 652,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23695,13 +23687,13 @@
    "8.1. Simplificación burocrática, digitalización, protección a las pymes y fiscalidad"
   ],
   "pagina": 92,
-  "palabras": 34,
-  "texto": "- Ventanilla única, digitalización y acompañamiento: Reforzaremos la ventanilla única administrativa y aceleraremos la digitalización para reducir trabas y trámites burocráticos, ofreciendo servicios públicos de acompañamiento para la modernización de pequeñas y medianas empresas."
+  "palabras": 63,
+  "texto": "- Ventanilla única, digitalización y acompañamiento: Reforzaremos la ventanilla única administrativa y aceleraremos la digitalización para reducir trabas y trámites burocráticos, ofreciendo servicios públicos de acompañamiento para la modernización de pequeñas y medianas empresas. Unificaremos las ayudas a pymes y autónomos en una convocatoria única, con plazos máximos de resolución breves. Crearemos un Kit Digital para la economía social basado en software libre."
  },
  {
   "id": "fa-0654",
   "partido": "fa",
-  "orden": 654,
+  "orden": 653,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23715,7 +23707,7 @@
  {
   "id": "fa-0655",
   "partido": "fa",
-  "orden": 655,
+  "orden": 654,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23729,7 +23721,7 @@
  {
   "id": "fa-0656",
   "partido": "fa",
-  "orden": 656,
+  "orden": 655,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23743,7 +23735,7 @@
  {
   "id": "fa-0657",
   "partido": "fa",
-  "orden": 657,
+  "orden": 656,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23757,7 +23749,7 @@
  {
   "id": "fa-0658",
   "partido": "fa",
-  "orden": 658,
+  "orden": 657,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23771,7 +23763,7 @@
  {
   "id": "fa-0659",
   "partido": "fa",
-  "orden": 659,
+  "orden": 658,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23779,13 +23771,13 @@
    "8.1. Simplificación burocrática, digitalización, protección a las pymes y fiscalidad"
   ],
   "pagina": 93,
-  "palabras": 81,
-  "texto": "- Protección del alquiler comercial en la LAU: Reformaremos la Ley de Arrendamientos Urbanos (LAU) para proteger a autónomos y pequeñas empresas frente a subidas abusivas en los alquileres de locales y frenar la especulación inmobiliaria. Garantizaremos contratos mínimos de 5 años, un límite legal a las subidas anuales y el derecho a la renovación del contrato (con indemnización por expulsión para especulación). En zonas tensionadas por el turismo, los grandes tenedores deberán sujetarse a un índice de precios de referencia."
+  "palabras": 78,
+  "texto": "- Protección del alquiler comercial en la LAU: Reformaremos la Ley de Arrendamientos Urbanos (LAU) para proteger a autónomos y pequeñas empresas frente a subidas abusivas en los alquileres de locales y frenar la especulación inmobiliaria. Garantizaremos contratos mínimos de 5 años, un límite legal a las subidas anuales y el derecho a la renovación del contrato (con indemnización por expulsión para especulación). En zonas tensionadas, los grandes tenedores deberán sujetarse a un índice de precios de referencia."
  },
  {
   "id": "fa-0660",
   "partido": "fa",
-  "orden": 660,
+  "orden": 659,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23799,7 +23791,7 @@
  {
   "id": "fa-0661",
   "partido": "fa",
-  "orden": 661,
+  "orden": 660,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23813,7 +23805,7 @@
  {
   "id": "fa-0662",
   "partido": "fa",
-  "orden": 662,
+  "orden": 661,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23827,7 +23819,7 @@
  {
   "id": "fa-0663",
   "partido": "fa",
-  "orden": 663,
+  "orden": 662,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23841,7 +23833,7 @@
  {
   "id": "fa-0664",
   "partido": "fa",
-  "orden": 664,
+  "orden": 663,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23855,7 +23847,7 @@
  {
   "id": "fa-0665",
   "partido": "fa",
-  "orden": 665,
+  "orden": 664,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23869,7 +23861,7 @@
  {
   "id": "fa-0666",
   "partido": "fa",
-  "orden": 666,
+  "orden": 665,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23883,7 +23875,7 @@
  {
   "id": "fa-0667",
   "partido": "fa",
-  "orden": 667,
+  "orden": 666,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23897,7 +23889,7 @@
  {
   "id": "fa-0668",
   "partido": "fa",
-  "orden": 668,
+  "orden": 667,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23911,7 +23903,7 @@
  {
   "id": "fa-0669",
   "partido": "fa",
-  "orden": 669,
+  "orden": 668,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23925,7 +23917,7 @@
  {
   "id": "fa-0670",
   "partido": "fa",
-  "orden": 670,
+  "orden": 669,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23939,7 +23931,7 @@
  {
   "id": "fa-0671",
   "partido": "fa",
-  "orden": 671,
+  "orden": 670,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23953,7 +23945,7 @@
  {
   "id": "fa-0672",
   "partido": "fa",
-  "orden": 672,
+  "orden": 671,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23967,7 +23959,7 @@
  {
   "id": "fa-0673",
   "partido": "fa",
-  "orden": 673,
+  "orden": 672,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23981,7 +23973,7 @@
  {
   "id": "fa-0674",
   "partido": "fa",
-  "orden": 674,
+  "orden": 673,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -23995,7 +23987,7 @@
  {
   "id": "fa-0675",
   "partido": "fa",
-  "orden": 675,
+  "orden": 674,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24009,7 +24001,7 @@
  {
   "id": "fa-0676",
   "partido": "fa",
-  "orden": 676,
+  "orden": 675,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24023,7 +24015,7 @@
  {
   "id": "fa-0677",
   "partido": "fa",
-  "orden": 677,
+  "orden": 676,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24037,7 +24029,7 @@
  {
   "id": "fa-0678",
   "partido": "fa",
-  "orden": 678,
+  "orden": 677,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24051,7 +24043,7 @@
  {
   "id": "fa-0679",
   "partido": "fa",
-  "orden": 679,
+  "orden": 678,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24065,7 +24057,7 @@
  {
   "id": "fa-0680",
   "partido": "fa",
-  "orden": 680,
+  "orden": 679,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24079,7 +24071,7 @@
  {
   "id": "fa-0681",
   "partido": "fa",
-  "orden": 681,
+  "orden": 680,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24093,7 +24085,7 @@
  {
   "id": "fa-0682",
   "partido": "fa",
-  "orden": 682,
+  "orden": 681,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24107,7 +24099,7 @@
  {
   "id": "fa-0683",
   "partido": "fa",
-  "orden": 683,
+  "orden": 682,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24121,7 +24113,7 @@
  {
   "id": "fa-0684",
   "partido": "fa",
-  "orden": 684,
+  "orden": 683,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24135,7 +24127,7 @@
  {
   "id": "fa-0685",
   "partido": "fa",
-  "orden": 685,
+  "orden": 684,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24149,7 +24141,7 @@
  {
   "id": "fa-0686",
   "partido": "fa",
-  "orden": 686,
+  "orden": 685,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24163,7 +24155,7 @@
  {
   "id": "fa-0687",
   "partido": "fa",
-  "orden": 687,
+  "orden": 686,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24177,7 +24169,7 @@
  {
   "id": "fa-0688",
   "partido": "fa",
-  "orden": 688,
+  "orden": 687,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24191,7 +24183,7 @@
  {
   "id": "fa-0689",
   "partido": "fa",
-  "orden": 689,
+  "orden": 688,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24205,7 +24197,7 @@
  {
   "id": "fa-0690",
   "partido": "fa",
-  "orden": 690,
+  "orden": 689,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24219,7 +24211,7 @@
  {
   "id": "fa-0691",
   "partido": "fa",
-  "orden": 691,
+  "orden": 690,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24233,7 +24225,7 @@
  {
   "id": "fa-0692",
   "partido": "fa",
-  "orden": 692,
+  "orden": 691,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24247,7 +24239,7 @@
  {
   "id": "fa-0693",
   "partido": "fa",
-  "orden": 693,
+  "orden": 692,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24261,7 +24253,7 @@
  {
   "id": "fa-0694",
   "partido": "fa",
-  "orden": 694,
+  "orden": 693,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24275,7 +24267,7 @@
  {
   "id": "fa-0695",
   "partido": "fa",
-  "orden": 695,
+  "orden": 694,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24289,7 +24281,7 @@
  {
   "id": "fa-0696",
   "partido": "fa",
-  "orden": 696,
+  "orden": 695,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24303,7 +24295,7 @@
  {
   "id": "fa-0697",
   "partido": "fa",
-  "orden": 697,
+  "orden": 696,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24317,7 +24309,7 @@
  {
   "id": "fa-0698",
   "partido": "fa",
-  "orden": 698,
+  "orden": 697,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24331,7 +24323,7 @@
  {
   "id": "fa-0699",
   "partido": "fa",
-  "orden": 699,
+  "orden": 698,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24345,7 +24337,7 @@
  {
   "id": "fa-0700",
   "partido": "fa",
-  "orden": 700,
+  "orden": 699,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24359,7 +24351,7 @@
  {
   "id": "fa-0701",
   "partido": "fa",
-  "orden": 701,
+  "orden": 700,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24373,7 +24365,7 @@
  {
   "id": "fa-0702",
   "partido": "fa",
-  "orden": 702,
+  "orden": 701,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24387,7 +24379,7 @@
  {
   "id": "fa-0703",
   "partido": "fa",
-  "orden": 703,
+  "orden": 702,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24401,7 +24393,7 @@
  {
   "id": "fa-0704",
   "partido": "fa",
-  "orden": 704,
+  "orden": 703,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -24415,7 +24407,7 @@
  {
   "id": "fa-0705",
   "partido": "fa",
-  "orden": 705,
+  "orden": 704,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24429,7 +24421,7 @@
  {
   "id": "fa-0706",
   "partido": "fa",
-  "orden": 706,
+  "orden": 705,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24443,7 +24435,7 @@
  {
   "id": "fa-0707",
   "partido": "fa",
-  "orden": 707,
+  "orden": 706,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24457,7 +24449,7 @@
  {
   "id": "fa-0708",
   "partido": "fa",
-  "orden": 708,
+  "orden": 707,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24471,7 +24463,7 @@
  {
   "id": "fa-0709",
   "partido": "fa",
-  "orden": 709,
+  "orden": 708,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24485,7 +24477,7 @@
  {
   "id": "fa-0710",
   "partido": "fa",
-  "orden": 710,
+  "orden": 709,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24499,7 +24491,7 @@
  {
   "id": "fa-0711",
   "partido": "fa",
-  "orden": 711,
+  "orden": 710,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24513,7 +24505,7 @@
  {
   "id": "fa-0712",
   "partido": "fa",
-  "orden": 712,
+  "orden": 711,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24527,7 +24519,7 @@
  {
   "id": "fa-0713",
   "partido": "fa",
-  "orden": 713,
+  "orden": 712,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24541,7 +24533,7 @@
  {
   "id": "fa-0714",
   "partido": "fa",
-  "orden": 714,
+  "orden": 713,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24555,7 +24547,7 @@
  {
   "id": "fa-0715",
   "partido": "fa",
-  "orden": 715,
+  "orden": 714,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24569,7 +24561,7 @@
  {
   "id": "fa-0716",
   "partido": "fa",
-  "orden": 716,
+  "orden": 715,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24583,7 +24575,7 @@
  {
   "id": "fa-0717",
   "partido": "fa",
-  "orden": 717,
+  "orden": 716,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24597,7 +24589,7 @@
  {
   "id": "fa-0718",
   "partido": "fa",
-  "orden": 718,
+  "orden": 717,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24611,7 +24603,7 @@
  {
   "id": "fa-0719",
   "partido": "fa",
-  "orden": 719,
+  "orden": 718,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24625,7 +24617,7 @@
  {
   "id": "fa-0720",
   "partido": "fa",
-  "orden": 720,
+  "orden": 719,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24639,7 +24631,7 @@
  {
   "id": "fa-0721",
   "partido": "fa",
-  "orden": 721,
+  "orden": 720,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -24653,7 +24645,7 @@
  {
   "id": "fa-0722",
   "partido": "fa",
-  "orden": 722,
+  "orden": 721,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24667,7 +24659,7 @@
  {
   "id": "fa-0723",
   "partido": "fa",
-  "orden": 723,
+  "orden": 722,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24681,7 +24673,7 @@
  {
   "id": "fa-0724",
   "partido": "fa",
-  "orden": 724,
+  "orden": 723,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24695,7 +24687,7 @@
  {
   "id": "fa-0725",
   "partido": "fa",
-  "orden": 725,
+  "orden": 724,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -24709,7 +24701,7 @@
  {
   "id": "fa-0726",
   "partido": "fa",
-  "orden": 726,
+  "orden": 725,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24723,7 +24715,7 @@
  {
   "id": "fa-0727",
   "partido": "fa",
-  "orden": 727,
+  "orden": 726,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24737,7 +24729,7 @@
  {
   "id": "fa-0728",
   "partido": "fa",
-  "orden": 728,
+  "orden": 727,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24751,7 +24743,7 @@
  {
   "id": "fa-0729",
   "partido": "fa",
-  "orden": 729,
+  "orden": 728,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -24765,7 +24757,7 @@
  {
   "id": "fa-0730",
   "partido": "fa",
-  "orden": 730,
+  "orden": 729,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24779,7 +24771,7 @@
  {
   "id": "fa-0731",
   "partido": "fa",
-  "orden": 731,
+  "orden": 730,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24793,7 +24785,7 @@
  {
   "id": "fa-0732",
   "partido": "fa",
-  "orden": 732,
+  "orden": 731,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24807,7 +24799,7 @@
  {
   "id": "fa-0733",
   "partido": "fa",
-  "orden": 733,
+  "orden": 732,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24821,7 +24813,7 @@
  {
   "id": "fa-0734",
   "partido": "fa",
-  "orden": 734,
+  "orden": 733,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24835,7 +24827,7 @@
  {
   "id": "fa-0735",
   "partido": "fa",
-  "orden": 735,
+  "orden": 734,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24850,7 +24842,7 @@
  {
   "id": "fa-0736",
   "partido": "fa",
-  "orden": 736,
+  "orden": 735,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24865,7 +24857,7 @@
  {
   "id": "fa-0737",
   "partido": "fa",
-  "orden": 737,
+  "orden": 736,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24880,7 +24872,7 @@
  {
   "id": "fa-0738",
   "partido": "fa",
-  "orden": 738,
+  "orden": 737,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24895,7 +24887,7 @@
  {
   "id": "fa-0739",
   "partido": "fa",
-  "orden": 739,
+  "orden": 738,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24910,7 +24902,7 @@
  {
   "id": "fa-0740",
   "partido": "fa",
-  "orden": 740,
+  "orden": 739,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24925,7 +24917,7 @@
  {
   "id": "fa-0741",
   "partido": "fa",
-  "orden": 741,
+  "orden": 740,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24939,7 +24931,7 @@
  {
   "id": "fa-0742",
   "partido": "fa",
-  "orden": 742,
+  "orden": 741,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24953,7 +24945,7 @@
  {
   "id": "fa-0743",
   "partido": "fa",
-  "orden": 743,
+  "orden": 742,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24967,7 +24959,7 @@
  {
   "id": "fa-0744",
   "partido": "fa",
-  "orden": 744,
+  "orden": 743,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24981,7 +24973,7 @@
  {
   "id": "fa-0745",
   "partido": "fa",
-  "orden": 745,
+  "orden": 744,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -24995,7 +24987,7 @@
  {
   "id": "fa-0746",
   "partido": "fa",
-  "orden": 746,
+  "orden": 745,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25009,7 +25001,7 @@
  {
   "id": "fa-0747",
   "partido": "fa",
-  "orden": 747,
+  "orden": 746,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25023,7 +25015,7 @@
  {
   "id": "fa-0748",
   "partido": "fa",
-  "orden": 748,
+  "orden": 747,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25037,7 +25029,7 @@
  {
   "id": "fa-0749",
   "partido": "fa",
-  "orden": 749,
+  "orden": 748,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25051,7 +25043,7 @@
  {
   "id": "fa-0750",
   "partido": "fa",
-  "orden": 750,
+  "orden": 749,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25065,7 +25057,7 @@
  {
   "id": "fa-0751",
   "partido": "fa",
-  "orden": 751,
+  "orden": 750,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25079,7 +25071,7 @@
  {
   "id": "fa-0752",
   "partido": "fa",
-  "orden": 752,
+  "orden": 751,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25093,7 +25085,7 @@
  {
   "id": "fa-0753",
   "partido": "fa",
-  "orden": 753,
+  "orden": 752,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25107,7 +25099,7 @@
  {
   "id": "fa-0754",
   "partido": "fa",
-  "orden": 754,
+  "orden": 753,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25121,7 +25113,7 @@
  {
   "id": "fa-0755",
   "partido": "fa",
-  "orden": 755,
+  "orden": 754,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25135,7 +25127,7 @@
  {
   "id": "fa-0756",
   "partido": "fa",
-  "orden": 756,
+  "orden": 755,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25149,7 +25141,7 @@
  {
   "id": "fa-0757",
   "partido": "fa",
-  "orden": 757,
+  "orden": 756,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25163,7 +25155,7 @@
  {
   "id": "fa-0758",
   "partido": "fa",
-  "orden": 758,
+  "orden": 757,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25177,7 +25169,7 @@
  {
   "id": "fa-0759",
   "partido": "fa",
-  "orden": 759,
+  "orden": 758,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25191,7 +25183,7 @@
  {
   "id": "fa-0760",
   "partido": "fa",
-  "orden": 760,
+  "orden": 759,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25205,7 +25197,7 @@
  {
   "id": "fa-0761",
   "partido": "fa",
-  "orden": 761,
+  "orden": 760,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -25219,7 +25211,7 @@
  {
   "id": "fa-0762",
   "partido": "fa",
-  "orden": 762,
+  "orden": 761,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25233,7 +25225,7 @@
  {
   "id": "fa-0763",
   "partido": "fa",
-  "orden": 763,
+  "orden": 762,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25247,7 +25239,7 @@
  {
   "id": "fa-0764",
   "partido": "fa",
-  "orden": 764,
+  "orden": 763,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25261,7 +25253,7 @@
  {
   "id": "fa-0765",
   "partido": "fa",
-  "orden": 765,
+  "orden": 764,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25275,7 +25267,7 @@
  {
   "id": "fa-0766",
   "partido": "fa",
-  "orden": 766,
+  "orden": 765,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25289,7 +25281,7 @@
  {
   "id": "fa-0767",
   "partido": "fa",
-  "orden": 767,
+  "orden": 766,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25303,7 +25295,7 @@
  {
   "id": "fa-0768",
   "partido": "fa",
-  "orden": 768,
+  "orden": 767,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25317,7 +25309,7 @@
  {
   "id": "fa-0769",
   "partido": "fa",
-  "orden": 769,
+  "orden": 768,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25331,7 +25323,7 @@
  {
   "id": "fa-0770",
   "partido": "fa",
-  "orden": 770,
+  "orden": 769,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25345,7 +25337,7 @@
  {
   "id": "fa-0771",
   "partido": "fa",
-  "orden": 771,
+  "orden": 770,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25359,7 +25351,7 @@
  {
   "id": "fa-0772",
   "partido": "fa",
-  "orden": 772,
+  "orden": 771,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25373,7 +25365,7 @@
  {
   "id": "fa-0773",
   "partido": "fa",
-  "orden": 773,
+  "orden": 772,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25387,7 +25379,7 @@
  {
   "id": "fa-0774",
   "partido": "fa",
-  "orden": 774,
+  "orden": 773,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25401,7 +25393,7 @@
  {
   "id": "fa-0775",
   "partido": "fa",
-  "orden": 775,
+  "orden": 774,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25415,7 +25407,7 @@
  {
   "id": "fa-0776",
   "partido": "fa",
-  "orden": 776,
+  "orden": 775,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25429,7 +25421,7 @@
  {
   "id": "fa-0777",
   "partido": "fa",
-  "orden": 777,
+  "orden": 776,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25443,7 +25435,7 @@
  {
   "id": "fa-0778",
   "partido": "fa",
-  "orden": 778,
+  "orden": 777,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -25457,7 +25449,7 @@
  {
   "id": "fa-0779",
   "partido": "fa",
-  "orden": 779,
+  "orden": 778,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25471,7 +25463,7 @@
  {
   "id": "fa-0780",
   "partido": "fa",
-  "orden": 780,
+  "orden": 779,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25485,7 +25477,7 @@
  {
   "id": "fa-0781",
   "partido": "fa",
-  "orden": 781,
+  "orden": 780,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25499,7 +25491,7 @@
  {
   "id": "fa-0782",
   "partido": "fa",
-  "orden": 782,
+  "orden": 781,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25513,7 +25505,7 @@
  {
   "id": "fa-0783",
   "partido": "fa",
-  "orden": 783,
+  "orden": 782,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25528,7 +25520,7 @@
  {
   "id": "fa-0784",
   "partido": "fa",
-  "orden": 784,
+  "orden": 783,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25543,7 +25535,7 @@
  {
   "id": "fa-0785",
   "partido": "fa",
-  "orden": 785,
+  "orden": 784,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25558,7 +25550,7 @@
  {
   "id": "fa-0786",
   "partido": "fa",
-  "orden": 786,
+  "orden": 785,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25573,7 +25565,7 @@
  {
   "id": "fa-0787",
   "partido": "fa",
-  "orden": 787,
+  "orden": 786,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25588,7 +25580,7 @@
  {
   "id": "fa-0788",
   "partido": "fa",
-  "orden": 788,
+  "orden": 787,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -25602,7 +25594,7 @@
  {
   "id": "fa-0789",
   "partido": "fa",
-  "orden": 789,
+  "orden": 788,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25616,7 +25608,7 @@
  {
   "id": "fa-0790",
   "partido": "fa",
-  "orden": 790,
+  "orden": 789,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25630,7 +25622,7 @@
  {
   "id": "fa-0791",
   "partido": "fa",
-  "orden": 791,
+  "orden": 790,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25644,7 +25636,7 @@
  {
   "id": "fa-0792",
   "partido": "fa",
-  "orden": 792,
+  "orden": 791,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25659,7 +25651,7 @@
  {
   "id": "fa-0793",
   "partido": "fa",
-  "orden": 793,
+  "orden": 792,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25674,7 +25666,7 @@
  {
   "id": "fa-0794",
   "partido": "fa",
-  "orden": 794,
+  "orden": 793,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25689,7 +25681,7 @@
  {
   "id": "fa-0795",
   "partido": "fa",
-  "orden": 795,
+  "orden": 794,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25704,7 +25696,7 @@
  {
   "id": "fa-0796",
   "partido": "fa",
-  "orden": 796,
+  "orden": 795,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25718,7 +25710,7 @@
  {
   "id": "fa-0797",
   "partido": "fa",
-  "orden": 797,
+  "orden": 796,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25732,7 +25724,7 @@
  {
   "id": "fa-0798",
   "partido": "fa",
-  "orden": 798,
+  "orden": 797,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25746,7 +25738,7 @@
  {
   "id": "fa-0799",
   "partido": "fa",
-  "orden": 799,
+  "orden": 798,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25760,7 +25752,7 @@
  {
   "id": "fa-0800",
   "partido": "fa",
-  "orden": 800,
+  "orden": 799,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25774,7 +25766,7 @@
  {
   "id": "fa-0801",
   "partido": "fa",
-  "orden": 801,
+  "orden": 800,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25788,7 +25780,7 @@
  {
   "id": "fa-0802",
   "partido": "fa",
-  "orden": 802,
+  "orden": 801,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -25802,7 +25794,7 @@
  {
   "id": "fa-0803",
   "partido": "fa",
-  "orden": 803,
+  "orden": 802,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25816,7 +25808,7 @@
  {
   "id": "fa-0804",
   "partido": "fa",
-  "orden": 804,
+  "orden": 803,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25830,7 +25822,7 @@
  {
   "id": "fa-0805",
   "partido": "fa",
-  "orden": 805,
+  "orden": 804,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25844,7 +25836,7 @@
  {
   "id": "fa-0806",
   "partido": "fa",
-  "orden": 806,
+  "orden": 805,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25858,7 +25850,7 @@
  {
   "id": "fa-0807",
   "partido": "fa",
-  "orden": 807,
+  "orden": 806,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25872,7 +25864,7 @@
  {
   "id": "fa-0808",
   "partido": "fa",
-  "orden": 808,
+  "orden": 807,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25886,7 +25878,7 @@
  {
   "id": "fa-0809",
   "partido": "fa",
-  "orden": 809,
+  "orden": 808,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25900,7 +25892,7 @@
  {
   "id": "fa-0810",
   "partido": "fa",
-  "orden": 810,
+  "orden": 809,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25914,7 +25906,7 @@
  {
   "id": "fa-0811",
   "partido": "fa",
-  "orden": 811,
+  "orden": 810,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25928,7 +25920,7 @@
  {
   "id": "fa-0812",
   "partido": "fa",
-  "orden": 812,
+  "orden": 811,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25942,7 +25934,7 @@
  {
   "id": "fa-0813",
   "partido": "fa",
-  "orden": 813,
+  "orden": 812,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25956,7 +25948,7 @@
  {
   "id": "fa-0814",
   "partido": "fa",
-  "orden": 814,
+  "orden": 813,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25970,7 +25962,7 @@
  {
   "id": "fa-0815",
   "partido": "fa",
-  "orden": 815,
+  "orden": 814,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25984,7 +25976,7 @@
  {
   "id": "fa-0816",
   "partido": "fa",
-  "orden": 816,
+  "orden": 815,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -25998,7 +25990,7 @@
  {
   "id": "fa-0817",
   "partido": "fa",
-  "orden": 817,
+  "orden": 816,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26012,7 +26004,7 @@
  {
   "id": "fa-0818",
   "partido": "fa",
-  "orden": 818,
+  "orden": 817,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26026,7 +26018,7 @@
  {
   "id": "fa-0819",
   "partido": "fa",
-  "orden": 819,
+  "orden": 818,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26040,7 +26032,7 @@
  {
   "id": "fa-0820",
   "partido": "fa",
-  "orden": 820,
+  "orden": 819,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26054,7 +26046,7 @@
  {
   "id": "fa-0821",
   "partido": "fa",
-  "orden": 821,
+  "orden": 820,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26068,7 +26060,7 @@
  {
   "id": "fa-0822",
   "partido": "fa",
-  "orden": 822,
+  "orden": 821,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26082,7 +26074,7 @@
  {
   "id": "fa-0823",
   "partido": "fa",
-  "orden": 823,
+  "orden": 822,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26096,7 +26088,7 @@
  {
   "id": "fa-0824",
   "partido": "fa",
-  "orden": 824,
+  "orden": 823,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26110,7 +26102,7 @@
  {
   "id": "fa-0825",
   "partido": "fa",
-  "orden": 825,
+  "orden": 824,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -26124,7 +26116,7 @@
  {
   "id": "fa-0826",
   "partido": "fa",
-  "orden": 826,
+  "orden": 825,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26138,7 +26130,7 @@
  {
   "id": "fa-0827",
   "partido": "fa",
-  "orden": 827,
+  "orden": 826,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26152,7 +26144,7 @@
  {
   "id": "fa-0828",
   "partido": "fa",
-  "orden": 828,
+  "orden": 827,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26166,7 +26158,7 @@
  {
   "id": "fa-0829",
   "partido": "fa",
-  "orden": 829,
+  "orden": 828,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26180,7 +26172,7 @@
  {
   "id": "fa-0830",
   "partido": "fa",
-  "orden": 830,
+  "orden": 829,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -26194,7 +26186,7 @@
  {
   "id": "fa-0831",
   "partido": "fa",
-  "orden": 831,
+  "orden": 830,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26208,7 +26200,7 @@
  {
   "id": "fa-0832",
   "partido": "fa",
-  "orden": 832,
+  "orden": 831,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26222,7 +26214,7 @@
  {
   "id": "fa-0833",
   "partido": "fa",
-  "orden": 833,
+  "orden": 832,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26236,7 +26228,7 @@
  {
   "id": "fa-0834",
   "partido": "fa",
-  "orden": 834,
+  "orden": 833,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26250,7 +26242,7 @@
  {
   "id": "fa-0835",
   "partido": "fa",
-  "orden": 835,
+  "orden": 834,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -26264,7 +26256,7 @@
  {
   "id": "fa-0836",
   "partido": "fa",
-  "orden": 836,
+  "orden": 835,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26278,7 +26270,7 @@
  {
   "id": "fa-0837",
   "partido": "fa",
-  "orden": 837,
+  "orden": 836,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26292,7 +26284,7 @@
  {
   "id": "fa-0838",
   "partido": "fa",
-  "orden": 838,
+  "orden": 837,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26306,7 +26298,7 @@
  {
   "id": "fa-0839",
   "partido": "fa",
-  "orden": 839,
+  "orden": 838,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26320,7 +26312,7 @@
  {
   "id": "fa-0840",
   "partido": "fa",
-  "orden": 840,
+  "orden": 839,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26334,7 +26326,7 @@
  {
   "id": "fa-0841",
   "partido": "fa",
-  "orden": 841,
+  "orden": 840,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26348,7 +26340,7 @@
  {
   "id": "fa-0842",
   "partido": "fa",
-  "orden": 842,
+  "orden": 841,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26363,7 +26355,7 @@
  {
   "id": "fa-0843",
   "partido": "fa",
-  "orden": 843,
+  "orden": 842,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26378,7 +26370,7 @@
  {
   "id": "fa-0844",
   "partido": "fa",
-  "orden": 844,
+  "orden": 843,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26393,7 +26385,7 @@
  {
   "id": "fa-0845",
   "partido": "fa",
-  "orden": 845,
+  "orden": 844,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26408,7 +26400,7 @@
  {
   "id": "fa-0846",
   "partido": "fa",
-  "orden": 846,
+  "orden": 845,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26423,7 +26415,7 @@
  {
   "id": "fa-0847",
   "partido": "fa",
-  "orden": 847,
+  "orden": 846,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26438,7 +26430,7 @@
  {
   "id": "fa-0848",
   "partido": "fa",
-  "orden": 848,
+  "orden": 847,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26453,7 +26445,7 @@
  {
   "id": "fa-0849",
   "partido": "fa",
-  "orden": 849,
+  "orden": 848,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26468,7 +26460,7 @@
  {
   "id": "fa-0850",
   "partido": "fa",
-  "orden": 850,
+  "orden": 849,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26483,7 +26475,7 @@
  {
   "id": "fa-0851",
   "partido": "fa",
-  "orden": 851,
+  "orden": 850,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -26497,7 +26489,7 @@
  {
   "id": "fa-0852",
   "partido": "fa",
-  "orden": 852,
+  "orden": 851,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26511,7 +26503,7 @@
  {
   "id": "fa-0853",
   "partido": "fa",
-  "orden": 853,
+  "orden": 852,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26525,7 +26517,7 @@
  {
   "id": "fa-0854",
   "partido": "fa",
-  "orden": 854,
+  "orden": 853,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26539,7 +26531,7 @@
  {
   "id": "fa-0855",
   "partido": "fa",
-  "orden": 855,
+  "orden": 854,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26553,7 +26545,7 @@
  {
   "id": "fa-0856",
   "partido": "fa",
-  "orden": 856,
+  "orden": 855,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26567,7 +26559,7 @@
  {
   "id": "fa-0857",
   "partido": "fa",
-  "orden": 857,
+  "orden": 856,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26581,7 +26573,7 @@
  {
   "id": "fa-0858",
   "partido": "fa",
-  "orden": 858,
+  "orden": 857,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -26595,7 +26587,7 @@
  {
   "id": "fa-0859",
   "partido": "fa",
-  "orden": 859,
+  "orden": 858,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26609,7 +26601,7 @@
  {
   "id": "fa-0860",
   "partido": "fa",
-  "orden": 860,
+  "orden": 859,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26623,7 +26615,7 @@
  {
   "id": "fa-0861",
   "partido": "fa",
-  "orden": 861,
+  "orden": 860,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -26637,7 +26629,7 @@
  {
   "id": "fa-0862",
   "partido": "fa",
-  "orden": 862,
+  "orden": 861,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26651,7 +26643,7 @@
  {
   "id": "fa-0863",
   "partido": "fa",
-  "orden": 863,
+  "orden": 862,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26665,7 +26657,7 @@
  {
   "id": "fa-0864",
   "partido": "fa",
-  "orden": 864,
+  "orden": 863,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26679,7 +26671,7 @@
  {
   "id": "fa-0865",
   "partido": "fa",
-  "orden": 865,
+  "orden": 864,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26694,7 +26686,7 @@
  {
   "id": "fa-0866",
   "partido": "fa",
-  "orden": 866,
+  "orden": 865,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26709,7 +26701,7 @@
  {
   "id": "fa-0867",
   "partido": "fa",
-  "orden": 867,
+  "orden": 866,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26724,7 +26716,7 @@
  {
   "id": "fa-0868",
   "partido": "fa",
-  "orden": 868,
+  "orden": 867,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26739,7 +26731,7 @@
  {
   "id": "fa-0869",
   "partido": "fa",
-  "orden": 869,
+  "orden": 868,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26754,7 +26746,7 @@
  {
   "id": "fa-0870",
   "partido": "fa",
-  "orden": 870,
+  "orden": 869,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26769,7 +26761,7 @@
  {
   "id": "fa-0871",
   "partido": "fa",
-  "orden": 871,
+  "orden": 870,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26784,7 +26776,7 @@
  {
   "id": "fa-0872",
   "partido": "fa",
-  "orden": 872,
+  "orden": 871,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26799,7 +26791,7 @@
  {
   "id": "fa-0873",
   "partido": "fa",
-  "orden": 873,
+  "orden": 872,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26814,7 +26806,7 @@
  {
   "id": "fa-0874",
   "partido": "fa",
-  "orden": 874,
+  "orden": 873,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -26828,7 +26820,7 @@
  {
   "id": "fa-0875",
   "partido": "fa",
-  "orden": 875,
+  "orden": 874,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26842,7 +26834,7 @@
  {
   "id": "fa-0876",
   "partido": "fa",
-  "orden": 876,
+  "orden": 875,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26856,7 +26848,7 @@
  {
   "id": "fa-0877",
   "partido": "fa",
-  "orden": 877,
+  "orden": 876,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26870,7 +26862,7 @@
  {
   "id": "fa-0878",
   "partido": "fa",
-  "orden": 878,
+  "orden": 877,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26884,7 +26876,7 @@
  {
   "id": "fa-0879",
   "partido": "fa",
-  "orden": 879,
+  "orden": 878,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26898,7 +26890,7 @@
  {
   "id": "fa-0880",
   "partido": "fa",
-  "orden": 880,
+  "orden": 879,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26912,7 +26904,7 @@
  {
   "id": "fa-0881",
   "partido": "fa",
-  "orden": 881,
+  "orden": 880,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26926,7 +26918,7 @@
  {
   "id": "fa-0882",
   "partido": "fa",
-  "orden": 882,
+  "orden": 881,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26940,7 +26932,7 @@
  {
   "id": "fa-0883",
   "partido": "fa",
-  "orden": 883,
+  "orden": 882,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26954,7 +26946,7 @@
  {
   "id": "fa-0884",
   "partido": "fa",
-  "orden": 884,
+  "orden": 883,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26968,7 +26960,7 @@
  {
   "id": "fa-0885",
   "partido": "fa",
-  "orden": 885,
+  "orden": 884,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26982,7 +26974,7 @@
  {
   "id": "fa-0886",
   "partido": "fa",
-  "orden": 886,
+  "orden": 885,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -26996,7 +26988,7 @@
  {
   "id": "fa-0887",
   "partido": "fa",
-  "orden": 887,
+  "orden": 886,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27010,7 +27002,7 @@
  {
   "id": "fa-0888",
   "partido": "fa",
-  "orden": 888,
+  "orden": 887,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -27024,7 +27016,7 @@
  {
   "id": "fa-0889",
   "partido": "fa",
-  "orden": 889,
+  "orden": 888,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27038,7 +27030,7 @@
  {
   "id": "fa-0890",
   "partido": "fa",
-  "orden": 890,
+  "orden": 889,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27052,7 +27044,7 @@
  {
   "id": "fa-0891",
   "partido": "fa",
-  "orden": 891,
+  "orden": 890,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27066,7 +27058,7 @@
  {
   "id": "fa-0892",
   "partido": "fa",
-  "orden": 892,
+  "orden": 891,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27080,7 +27072,7 @@
  {
   "id": "fa-0893",
   "partido": "fa",
-  "orden": 893,
+  "orden": 892,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -27094,7 +27086,7 @@
  {
   "id": "fa-0894",
   "partido": "fa",
-  "orden": 894,
+  "orden": 893,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27108,7 +27100,7 @@
  {
   "id": "fa-0895",
   "partido": "fa",
-  "orden": 895,
+  "orden": 894,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27122,7 +27114,7 @@
  {
   "id": "fa-0896",
   "partido": "fa",
-  "orden": 896,
+  "orden": 895,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27136,7 +27128,7 @@
  {
   "id": "fa-0897",
   "partido": "fa",
-  "orden": 897,
+  "orden": 896,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27150,7 +27142,7 @@
  {
   "id": "fa-0898",
   "partido": "fa",
-  "orden": 898,
+  "orden": 897,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -27164,7 +27156,7 @@
  {
   "id": "fa-0899",
   "partido": "fa",
-  "orden": 899,
+  "orden": 898,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27178,7 +27170,7 @@
  {
   "id": "fa-0900",
   "partido": "fa",
-  "orden": 900,
+  "orden": 899,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27192,7 +27184,7 @@
  {
   "id": "fa-0901",
   "partido": "fa",
-  "orden": 901,
+  "orden": 900,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27206,7 +27198,7 @@
  {
   "id": "fa-0902",
   "partido": "fa",
-  "orden": 902,
+  "orden": 901,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27220,7 +27212,7 @@
  {
   "id": "fa-0903",
   "partido": "fa",
-  "orden": 903,
+  "orden": 902,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -27234,7 +27226,7 @@
  {
   "id": "fa-0904",
   "partido": "fa",
-  "orden": 904,
+  "orden": 903,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27248,7 +27240,7 @@
  {
   "id": "fa-0905",
   "partido": "fa",
-  "orden": 905,
+  "orden": 904,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27262,7 +27254,7 @@
  {
   "id": "fa-0906",
   "partido": "fa",
-  "orden": 906,
+  "orden": 905,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27276,7 +27268,7 @@
  {
   "id": "fa-0907",
   "partido": "fa",
-  "orden": 907,
+  "orden": 906,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -27290,7 +27282,7 @@
  {
   "id": "fa-0908",
   "partido": "fa",
-  "orden": 908,
+  "orden": 907,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27304,7 +27296,7 @@
  {
   "id": "fa-0909",
   "partido": "fa",
-  "orden": 909,
+  "orden": 908,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27318,7 +27310,7 @@
  {
   "id": "fa-0910",
   "partido": "fa",
-  "orden": 910,
+  "orden": 909,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27332,7 +27324,7 @@
  {
   "id": "fa-0911",
   "partido": "fa",
-  "orden": 911,
+  "orden": 910,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27346,7 +27338,7 @@
  {
   "id": "fa-0912",
   "partido": "fa",
-  "orden": 912,
+  "orden": 911,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27361,7 +27353,7 @@
  {
   "id": "fa-0913",
   "partido": "fa",
-  "orden": 913,
+  "orden": 912,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27376,7 +27368,7 @@
  {
   "id": "fa-0914",
   "partido": "fa",
-  "orden": 914,
+  "orden": 913,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27391,7 +27383,7 @@
  {
   "id": "fa-0915",
   "partido": "fa",
-  "orden": 915,
+  "orden": 914,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27406,7 +27398,7 @@
  {
   "id": "fa-0916",
   "partido": "fa",
-  "orden": 916,
+  "orden": 915,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27421,7 +27413,7 @@
  {
   "id": "fa-0917",
   "partido": "fa",
-  "orden": 917,
+  "orden": 916,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -27436,7 +27428,7 @@
  {
   "id": "fa-0918",
   "partido": "fa",
-  "orden": 918,
+  "orden": 917,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27451,7 +27443,7 @@
  {
   "id": "fa-0919",
   "partido": "fa",
-  "orden": 919,
+  "orden": 918,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27466,7 +27458,7 @@
  {
   "id": "fa-0920",
   "partido": "fa",
-  "orden": 920,
+  "orden": 919,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -27480,7 +27472,7 @@
  {
   "id": "fa-0921",
   "partido": "fa",
-  "orden": 921,
+  "orden": 920,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27494,7 +27486,7 @@
  {
   "id": "fa-0922",
   "partido": "fa",
-  "orden": 922,
+  "orden": 921,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27508,7 +27500,7 @@
  {
   "id": "fa-0923",
   "partido": "fa",
-  "orden": 923,
+  "orden": 922,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -27522,7 +27514,7 @@
  {
   "id": "fa-0924",
   "partido": "fa",
-  "orden": 924,
+  "orden": 923,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27536,7 +27528,7 @@
  {
   "id": "fa-0925",
   "partido": "fa",
-  "orden": 925,
+  "orden": 924,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27550,7 +27542,7 @@
  {
   "id": "fa-0926",
   "partido": "fa",
-  "orden": 926,
+  "orden": 925,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27564,7 +27556,7 @@
  {
   "id": "fa-0927",
   "partido": "fa",
-  "orden": 927,
+  "orden": 926,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27578,7 +27570,7 @@
  {
   "id": "fa-0928",
   "partido": "fa",
-  "orden": 928,
+  "orden": 927,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27592,7 +27584,7 @@
  {
   "id": "fa-0929",
   "partido": "fa",
-  "orden": 929,
+  "orden": 928,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27606,7 +27598,7 @@
  {
   "id": "fa-0930",
   "partido": "fa",
-  "orden": 930,
+  "orden": 929,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27620,7 +27612,7 @@
  {
   "id": "fa-0931",
   "partido": "fa",
-  "orden": 931,
+  "orden": 930,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27634,7 +27626,7 @@
  {
   "id": "fa-0932",
   "partido": "fa",
-  "orden": 932,
+  "orden": 931,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27648,7 +27640,7 @@
  {
   "id": "fa-0933",
   "partido": "fa",
-  "orden": 933,
+  "orden": 932,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27662,7 +27654,7 @@
  {
   "id": "fa-0934",
   "partido": "fa",
-  "orden": 934,
+  "orden": 933,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27676,7 +27668,7 @@
  {
   "id": "fa-0935",
   "partido": "fa",
-  "orden": 935,
+  "orden": 934,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27690,7 +27682,7 @@
  {
   "id": "fa-0936",
   "partido": "fa",
-  "orden": 936,
+  "orden": 935,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27704,7 +27696,7 @@
  {
   "id": "fa-0937",
   "partido": "fa",
-  "orden": 937,
+  "orden": 936,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27718,7 +27710,7 @@
  {
   "id": "fa-0938",
   "partido": "fa",
-  "orden": 938,
+  "orden": 937,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27732,7 +27724,7 @@
  {
   "id": "fa-0939",
   "partido": "fa",
-  "orden": 939,
+  "orden": 938,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27746,7 +27738,7 @@
  {
   "id": "fa-0940",
   "partido": "fa",
-  "orden": 940,
+  "orden": 939,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27760,7 +27752,7 @@
  {
   "id": "fa-0941",
   "partido": "fa",
-  "orden": 941,
+  "orden": 940,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27774,7 +27766,7 @@
  {
   "id": "fa-0942",
   "partido": "fa",
-  "orden": 942,
+  "orden": 941,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27788,7 +27780,7 @@
  {
   "id": "fa-0943",
   "partido": "fa",
-  "orden": 943,
+  "orden": 942,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27802,7 +27794,7 @@
  {
   "id": "fa-0944",
   "partido": "fa",
-  "orden": 944,
+  "orden": 943,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27816,7 +27808,7 @@
  {
   "id": "fa-0945",
   "partido": "fa",
-  "orden": 945,
+  "orden": 944,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27830,7 +27822,7 @@
  {
   "id": "fa-0946",
   "partido": "fa",
-  "orden": 946,
+  "orden": 945,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27844,7 +27836,7 @@
  {
   "id": "fa-0947",
   "partido": "fa",
-  "orden": 947,
+  "orden": 946,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27858,7 +27850,7 @@
  {
   "id": "fa-0948",
   "partido": "fa",
-  "orden": 948,
+  "orden": 947,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27872,7 +27864,7 @@
  {
   "id": "fa-0949",
   "partido": "fa",
-  "orden": 949,
+  "orden": 948,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27886,7 +27878,7 @@
  {
   "id": "fa-0950",
   "partido": "fa",
-  "orden": 950,
+  "orden": 949,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27900,7 +27892,7 @@
  {
   "id": "fa-0951",
   "partido": "fa",
-  "orden": 951,
+  "orden": 950,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27914,7 +27906,7 @@
  {
   "id": "fa-0952",
   "partido": "fa",
-  "orden": 952,
+  "orden": 951,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27928,7 +27920,7 @@
  {
   "id": "fa-0953",
   "partido": "fa",
-  "orden": 953,
+  "orden": 952,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27942,7 +27934,7 @@
  {
   "id": "fa-0954",
   "partido": "fa",
-  "orden": 954,
+  "orden": 953,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27956,7 +27948,7 @@
  {
   "id": "fa-0955",
   "partido": "fa",
-  "orden": 955,
+  "orden": 954,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27970,7 +27962,7 @@
  {
   "id": "fa-0956",
   "partido": "fa",
-  "orden": 956,
+  "orden": 955,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27984,7 +27976,7 @@
  {
   "id": "fa-0957",
   "partido": "fa",
-  "orden": 957,
+  "orden": 956,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -27998,7 +27990,7 @@
  {
   "id": "fa-0958",
   "partido": "fa",
-  "orden": 958,
+  "orden": 957,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28012,7 +28004,7 @@
  {
   "id": "fa-0959",
   "partido": "fa",
-  "orden": 959,
+  "orden": 958,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28026,7 +28018,7 @@
  {
   "id": "fa-0960",
   "partido": "fa",
-  "orden": 960,
+  "orden": 959,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28040,7 +28032,7 @@
  {
   "id": "fa-0961",
   "partido": "fa",
-  "orden": 961,
+  "orden": 960,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28054,7 +28046,7 @@
  {
   "id": "fa-0962",
   "partido": "fa",
-  "orden": 962,
+  "orden": 961,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28068,7 +28060,7 @@
  {
   "id": "fa-0963",
   "partido": "fa",
-  "orden": 963,
+  "orden": 962,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28082,7 +28074,7 @@
  {
   "id": "fa-0964",
   "partido": "fa",
-  "orden": 964,
+  "orden": 963,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28096,7 +28088,7 @@
  {
   "id": "fa-0965",
   "partido": "fa",
-  "orden": 965,
+  "orden": 964,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28110,7 +28102,7 @@
  {
   "id": "fa-0966",
   "partido": "fa",
-  "orden": 966,
+  "orden": 965,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28124,7 +28116,7 @@
  {
   "id": "fa-0967",
   "partido": "fa",
-  "orden": 967,
+  "orden": 966,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28138,7 +28130,7 @@
  {
   "id": "fa-0968",
   "partido": "fa",
-  "orden": 968,
+  "orden": 967,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28152,7 +28144,7 @@
  {
   "id": "fa-0969",
   "partido": "fa",
-  "orden": 969,
+  "orden": 968,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28166,7 +28158,7 @@
  {
   "id": "fa-0970",
   "partido": "fa",
-  "orden": 970,
+  "orden": 969,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28180,7 +28172,7 @@
  {
   "id": "fa-0971",
   "partido": "fa",
-  "orden": 971,
+  "orden": 970,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28194,7 +28186,7 @@
  {
   "id": "fa-0972",
   "partido": "fa",
-  "orden": 972,
+  "orden": 971,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28208,7 +28200,7 @@
  {
   "id": "fa-0973",
   "partido": "fa",
-  "orden": 973,
+  "orden": 972,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28222,7 +28214,7 @@
  {
   "id": "fa-0974",
   "partido": "fa",
-  "orden": 974,
+  "orden": 973,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28236,7 +28228,7 @@
  {
   "id": "fa-0975",
   "partido": "fa",
-  "orden": 975,
+  "orden": 974,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28250,7 +28242,7 @@
  {
   "id": "fa-0976",
   "partido": "fa",
-  "orden": 976,
+  "orden": 975,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28264,7 +28256,7 @@
  {
   "id": "fa-0977",
   "partido": "fa",
-  "orden": 977,
+  "orden": 976,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28278,7 +28270,7 @@
  {
   "id": "fa-0978",
   "partido": "fa",
-  "orden": 978,
+  "orden": 977,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28292,7 +28284,7 @@
  {
   "id": "fa-0979",
   "partido": "fa",
-  "orden": 979,
+  "orden": 978,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28306,7 +28298,7 @@
  {
   "id": "fa-0980",
   "partido": "fa",
-  "orden": 980,
+  "orden": 979,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28320,7 +28312,7 @@
  {
   "id": "fa-0981",
   "partido": "fa",
-  "orden": 981,
+  "orden": 980,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -28334,7 +28326,7 @@
  {
   "id": "fa-0982",
   "partido": "fa",
-  "orden": 982,
+  "orden": 981,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28348,7 +28340,7 @@
  {
   "id": "fa-0983",
   "partido": "fa",
-  "orden": 983,
+  "orden": 982,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28362,7 +28354,7 @@
  {
   "id": "fa-0984",
   "partido": "fa",
-  "orden": 984,
+  "orden": 983,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28376,7 +28368,7 @@
  {
   "id": "fa-0985",
   "partido": "fa",
-  "orden": 985,
+  "orden": 984,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28390,7 +28382,7 @@
  {
   "id": "fa-0986",
   "partido": "fa",
-  "orden": 986,
+  "orden": 985,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28404,7 +28396,7 @@
  {
   "id": "fa-0987",
   "partido": "fa",
-  "orden": 987,
+  "orden": 986,
   "tipo": "texto",
   "numero": null,
   "ruta": [
@@ -28418,7 +28410,7 @@
  {
   "id": "fa-0988",
   "partido": "fa",
-  "orden": 988,
+  "orden": 987,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28432,7 +28424,7 @@
  {
   "id": "fa-0989",
   "partido": "fa",
-  "orden": 989,
+  "orden": 988,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28446,7 +28438,7 @@
  {
   "id": "fa-0990",
   "partido": "fa",
-  "orden": 990,
+  "orden": 989,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28460,7 +28452,7 @@
  {
   "id": "fa-0991",
   "partido": "fa",
-  "orden": 991,
+  "orden": 990,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28474,7 +28466,7 @@
  {
   "id": "fa-0992",
   "partido": "fa",
-  "orden": 992,
+  "orden": 991,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28488,7 +28480,7 @@
  {
   "id": "fa-0993",
   "partido": "fa",
-  "orden": 993,
+  "orden": 992,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28502,7 +28494,7 @@
  {
   "id": "fa-0994",
   "partido": "fa",
-  "orden": 994,
+  "orden": 993,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28516,7 +28508,7 @@
  {
   "id": "fa-0995",
   "partido": "fa",
-  "orden": 995,
+  "orden": 994,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28530,7 +28522,7 @@
  {
   "id": "fa-0996",
   "partido": "fa",
-  "orden": 996,
+  "orden": 995,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28544,7 +28536,7 @@
  {
   "id": "fa-0997",
   "partido": "fa",
-  "orden": 997,
+  "orden": 996,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28558,7 +28550,7 @@
  {
   "id": "fa-0998",
   "partido": "fa",
-  "orden": 998,
+  "orden": 997,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28572,7 +28564,7 @@
  {
   "id": "fa-0999",
   "partido": "fa",
-  "orden": 999,
+  "orden": 998,
   "tipo": "medida",
   "numero": null,
   "ruta": [
@@ -28586,7 +28578,7 @@
  {
   "id": "fa-1000",
   "partido": "fa",
-  "orden": 1000,
+  "orden": 999,
   "tipo": "medida",
   "numero": null,
   "ruta": [

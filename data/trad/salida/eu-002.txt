@@ -1,8 +1,8 @@
 @@@ fa-0216
 @h
-Kulturarako gutxienez BPGaren %0,2 legez bermatzea
+Legealdian gastu publikoaren %2 kulturara bideratzea
 @t
-- BPGaren %0,2ko gutxieneko inbertsio publikoa: Legez bermatuko dugu kulturara bideratutako aurrekontu-esleipen jarraitu eta gutxieneko bat, estatuko BPGaren gutxienez %0,2koa.
+- Kulturan gastu publikoaren %2ko inbertsioa: Legealdian zehar lortuko dugu administrazio publiko guztien gastu osoaren %2 kulturara bideratzeko helburua, Europar Batasunak gomendatzen duen bezala.
 @@@ fa-0217
 @h
 Kulturaren Sistema Publikoaren Legea
@@ -759,6 +759,11 @@ Plantillen partaidetza mozkinetan eta eskuratzeko lehentasun-eskubidea
 Plantillarekin partekatzen ez diren mozkinen gaineko %30eko karga
 @t
 - Partekatzen ez diren mozkinen gaineko karga: Estatuko karga bat sortuko dugu 50 milioi eurotik gorako fakturazioa duten eta mozkinak hazten zaizkien bitartean plantillaren soldatak atzean geratzen diren enpresentzat. Aurreko hiru ekitaldien batez bestekoa gainditzen duen ustiapen-mozkinaren gainean aplikatuko da, plantillaren soldata-igoera erreferentziazkora iristen ez denean: urteko inflazioa edo, handiagoa bada, indarrean dagoen Enplegurako eta Negoziazio Kolektiborako Akordioan (AENC) itundutakoa. Tasa %30ekoa izango da; erreferentziak adierazten duen adina soldata igotzen dituen enpresak ez du ezer ordainduko.
+@@@ fa-1001
+@h
+Hitzarmenetan KPIaren araberako soldata-berrikuspen klausula derrigorrezkoak
+@t
+- KPIari lotutako soldata-berrikuspen klausulak: Langileen Estatutua aldatuko dugu, hitzarmen kolektiboek erosteko ahalmena babesten duten soldata-berrikuspen klausulak nahitaez jaso ditzaten. Hitzarmenak halakorik jasotzen ez duenean, itundutako ordainsariak KPIaren arabera berrikusiko dira modu subsidiarioan: prezioak igotzen badira, soldatak igotzen dira.
 @@@ fa-0352
 @h
 Hitzarmena eta gehieneko soldata-ratioa eskatzea laguntza edo kontratu publikoak dituzten enpresei
@@ -809,11 +814,6 @@ Kudeaketa algoritmikoa lan-arrisku gisa eta datu emozionalen debekua
 Adimen artifiziala sartzea, nahitaezko negoziazio-gai
 @t
 - Adimen artifizialeko sistemak sartzea nahitaezko negoziazio-gai bihurtuko dugu, digitalizazioari buruzko 2020ko Europako esparru-akordioaren prozesuari jarraituz, hitzarmenetan algoritmoetarako batzorde paritarioekin.
-@@@ fa-0362
-@h
-Kaleratzea, kontratazioa eta langileen babesa
-@t
-- Kaleratzea, kontratazioa eta langileen babesa
 @@@ fa-0363
 @h
 Bidegabeko kaleratzeagatiko kalte-ordain konpontzaile eta disuasiboa
@@ -942,11 +942,6 @@ Mutualitateen kontrol publikoa indartzea
 Bero-boladen eta arrisku klimatikoen aurrean derrigorrezko lan-estandarrak
 @t
 - Langileen babesa handituko dugu arrisku klimatikoen aurrean, derrigorrezko lan-estandarrak garatuz langileak bero-boladetatik eta beste eragin batzuetatik babesteko, besteak beste ordutegien egokitzapena, hidratazio-protokoloak, atsedena eta autonomoentzako eta soldatapekoentzako jarduera-uzte klimatikorako mekanismoak muturreko alertetan.
-@@@ fa-0387
-@h
-Telelana, prestakuntza, praktikak eta etxeko lana
-@t
-Telelana, prestakuntza, praktikak eta etxeko lana
 @@@ fa-0388
 @h
 Borondatezko eta itzulgarria den telelanerako eskubidea, gastuak enpresaren kontura

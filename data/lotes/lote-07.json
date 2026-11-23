@@ -1376,6 +1376,17 @@
   "texto": "- Gravamen sobre beneficios no compartidos: Crearemos un gravamen estatal para las empresas con una cifra de facturación superior a 50 millones de euros cuyo beneficio crezca mientras los salarios de su plantilla se quedan atrás. Se aplicará sobre el beneficio de explotación que supere la media de los tres ejercicios anteriores cuando la subida salarial de la plantilla no alcance la de referencia: la inflación del año o, si es mayor, la pactada en el Acuerdo para el Empleo y la Negociación Colectiva (AENC) vigente. El tipo será del 30 %; la empresa que suba los salarios lo que marca la referencia no pagará nada."
  },
  {
+  "id": "fa-1001",
+  "partido": "fa",
+  "tipo": "medida",
+  "numero": null,
+  "ruta": [
+   "04. Salarios y pensiones dignos y precios asequibles",
+   "4.1. Salarios que deben crecer, más tiempo para la vida"
+  ],
+  "texto": "- Cláusulas de revisión salarial ligadas al IPC: Modificaremos el Estatuto de los Trabajadores para que los convenios colectivos incluyan obligatoriamente cláusulas de revisión salarial que preserven el poder adquisitivo. Cuando el convenio no las prevea, las retribuciones pactadas se revisarán de forma subsidiaria conforme al IPC: si suben los precios, suben los salarios."
+ },
+ {
   "id": "fa-0352",
   "partido": "fa",
   "tipo": "medida",
@@ -1486,24 +1497,14 @@
   "texto": "- Haremos de la introducción de sistemas de inteligencia artificial una materia de negociación obligatoria, siguiendo el proceso del Acuerdo marco europeo sobre digitalización de 2020, con comisiones paritarias de algoritmos en los convenios."
  },
  {
-  "id": "fa-0362",
-  "partido": "fa",
-  "tipo": "medida",
-  "numero": null,
-  "ruta": [
-   "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
-  ],
-  "texto": "- Despido, contratación y protección a los trabajadores"
- },
- {
   "id": "fa-0363",
   "partido": "fa",
   "tipo": "medida",
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
+   "4.1. Salarios que deben crecer, más tiempo para la vida",
+   "Despido, contratación y protección a los trabajadores"
   ],
   "texto": "- Despido reparador y disuasorio: Reformaremos la indemnización por despido improcedente para que repare el daño real causado a la persona trabajadora y disuada de los despidos injustificados, en línea con el artículo 24 de la Carta Social Europea revisada y con lo concluido por el Comité Europeo de Derechos Sociales sobre el sistema español de indemnización tasada."
  },
@@ -1514,7 +1515,8 @@
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
+   "4.1. Salarios que deben crecer, más tiempo para la vida",
+   "Despido, contratación y protección a los trabajadores"
   ],
   "texto": "- Autorización previa y compensación por despido tecnológico: Recuperaremos la autorización administrativa previa para despidos colectivos (o devolución de ayudas públicas en empresas con beneficios) y estableceremos un compromiso de cotización adicional a la Seguridad Social para empresas que despidan por implantar IA o automatización."
  },
@@ -1525,7 +1527,8 @@
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
+   "4.1. Salarios que deben crecer, más tiempo para la vida",
+   "Despido, contratación y protección a los trabajadores"
   ],
   "texto": "- Excluiremos de la contratación pública a las empresas condenadas por delitos contra la seguridad de los trabajadores, e impediremos que la reducción de la sanción por pago inmediato se aplique cuando haya accidentes de trabajo o enfermedades profesionales."
  },
@@ -1536,7 +1539,8 @@
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
+   "4.1. Salarios que deben crecer, más tiempo para la vida",
+   "Despido, contratación y protección a los trabajadores"
   ],
   "texto": "- Protección de trabajadores fijos discontinuos: Garantizaremos el llamamiento por orden y tiempo y el cómputo de toda la antigüedad, y modificaremos la regulación vigente para limitar las facultades del convenio colectivo al desarrollar los derechos que el Estatuto de los Trabajadores reconoce a las personas fijas discontinuas."
  },
@@ -1547,7 +1551,8 @@
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
+   "4.1. Salarios que deben crecer, más tiempo para la vida",
+   "Despido, contratación y protección a los trabajadores"
   ],
   "texto": "- Prohibición de dobles escalas salariales: Eliminaremos las dobles escalas salariales en las empresas y garantizaremos una formación real y tutelada en los contratos formativos."
  },
@@ -1558,7 +1563,8 @@
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
+   "4.1. Salarios que deben crecer, más tiempo para la vida",
+   "Despido, contratación y protección a los trabajadores"
   ],
   "texto": "- Periodo de prueba con garantías: Modificaremos el Estatuto de los Trabajadores para limitar la duración del periodo de prueba, obligar a las empresas a realizar efectivamente las pruebas y a facilitar a la persona trabajadora las evidencias que demuestren, en términos objetivos, que no las ha superado."
  },
@@ -1569,7 +1575,8 @@
   "numero": null,
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida"
+   "4.1. Salarios que deben crecer, más tiempo para la vida",
+   "Despido, contratación y protección a los trabajadores"
   ],
   "texto": "- Reformaremos la regulación de los centros especiales de empleo, para ajustarla a los principios de la Ley General de derechos de las personas con discapacidad y de su inclusión social."
  },
@@ -1778,18 +1785,6 @@
   "texto": "- Aumentaremos la protección de las personas trabajadoras frente a los riesgos climáticos desarrollando estándares laborales obligatorios para proteger a las personas trabajadoras frente a olas de calor y otros impactos, incluyendo adecuación de horarios, protocolos de hidratación, descanso y mecanismos de cese de actividad climática para autónomos y asalariados en alertas extremas."
  },
  {
-  "id": "fa-0387",
-  "partido": "fa",
-  "tipo": "texto",
-  "numero": null,
-  "ruta": [
-   "04. Salarios y pensiones dignos y precios asequibles",
-   "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
-  ],
-  "texto": "Teletrabajo, formación, prácticas y trabajo del hogar"
- },
- {
   "id": "fa-0388",
   "partido": "fa",
   "tipo": "medida",
@@ -1797,7 +1792,7 @@
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
+   "Teletrabajo, formación, prácticas y trabajo del hogar"
   ],
   "texto": "- Regulación garantista del teletrabajo: Derecho al teletrabajo voluntario y reversible en puestos compatibles, con asunción de gastos y equipos por la empresa y desconexión digital efectiva."
  },
@@ -1809,7 +1804,7 @@
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
+   "Teletrabajo, formación, prácticas y trabajo del hogar"
   ],
   "texto": "- Estatuto de las personas en prácticas: Impediremos el trabajo gratuito mediante un plan formativo obligatorio, tutoría efectiva, duración limitada, compensación de gastos y prohibición de sustituir puestos de trabajo."
  },
@@ -1821,7 +1816,7 @@
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
+   "Teletrabajo, formación, prácticas y trabajo del hogar"
   ],
   "texto": "- Formación Profesional y recualificación ante cambios tecnológicos: Formación dentro de la jornada laboral y planes de recualificación profesional vinculados a la automatización."
  },
@@ -1833,7 +1828,7 @@
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
+   "Teletrabajo, formación, prácticas y trabajo del hogar"
   ],
   "texto": "- Equiparación plena del trabajo del hogar: Prevención de riesgos laborales efectiva, inspección de trabajo e itinerario de profesionalización en el sector del hogar y cuidados."
  },
@@ -1845,7 +1840,7 @@
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
+   "Teletrabajo, formación, prácticas y trabajo del hogar"
   ],
   "texto": "Hacia una jornada laboral máxima de 32 horas semanales sin reducción salarial"
  },
@@ -1857,7 +1852,7 @@
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
+   "Teletrabajo, formación, prácticas y trabajo del hogar"
   ],
   "texto": "- Implantación inmediata a 37,5 horas en 2026 y 35 horas en el sector público, prohibiendo la compensación mediante horas extraordinarias y exigiendo la subida proporcional del salario hora en contratos a tiempo parcial."
  },
@@ -1869,7 +1864,7 @@
   "ruta": [
    "04. Salarios y pensiones dignos y precios asequibles",
    "4.1. Salarios que deben crecer, más tiempo para la vida",
-   "Protección por desempleo e inserción laboral"
+   "Teletrabajo, formación, prácticas y trabajo del hogar"
   ],
   "texto": "- Reduciremos la jornada laboral limitando el tiempo de trabajo efectivo de forma progresiva hasta las 32 horas semanales. Esta propuesta pretende una reducción y reparto equitativo del tiempo de trabajo, evitando situaciones de desempleo, subempleo y sobreexplotación, así como garantizar el derecho a un uso del tiempo marcado por las necesidades sociales y colectivas que haga realidad, con carácter general, el principio de adaptación del trabajo a la persona."
  },

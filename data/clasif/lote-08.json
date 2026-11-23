@@ -1216,7 +1216,7 @@
   "otros": [
    "imp-iva-indirectos"
   ],
-  "titular": "IVA franquiciado: sin liquidaciones periódicas por debajo de 85.000 euros anuales",
+  "titular": "IVA franquiciado opcional para quien facture menos de 85.000 euros anuales",
   "ejes": [],
   "nota": ""
  },
@@ -1224,7 +1224,7 @@
   "id": "fa-0651",
   "subtema": "eco-autonomos-pymes",
   "otros": [],
-  "titular": "Cotización fija bonificada para autónomos con ingresos inferiores al SMI",
+  "titular": "Mantener la tarifa plana de 88 euros mientras se ingrese menos del SMI",
   "ejes": [],
   "nota": ""
  },
@@ -1242,7 +1242,7 @@
   "otros": [
    "eco-autonomos-pymes"
   ],
-  "titular": "Reforzar la ventanilla única y la digitalización para reducir trámites",
+  "titular": "Reforzar la ventanilla única y unificar las ayudas a pymes y autónomos",
   "ejes": [],
   "nota": ""
  },

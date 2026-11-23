@@ -200,13 +200,6 @@
     "texto": "- Evaluación de impacto en salud y prohibición de datos sensibles: Reconoceremos por ley la gestión algorítmica como factor de riesgo laboral con evaluación previa obligatoria, y prohibiremos el tratamiento de datos emocionales, biométricos y videovigilancia permanente en teletrabajo."
    },
    {
-    "id": "fa-0362",
-    "partido": "fa",
-    "titular": "Despido, contratación y protección a los trabajadores",
-    "marca_actual": [],
-    "texto": "- Despido, contratación y protección a los trabajadores"
-   },
-   {
     "id": "fa-0363",
     "partido": "fa",
     "titular": "Indemnización por despido improcedente reparadora y disuasoria",
@@ -324,13 +317,6 @@
     "titular": "Estándares laborales obligatorios frente a olas de calor y riesgos climáticos",
     "marca_actual": [],
     "texto": "- Aumentaremos la protección de las personas trabajadoras frente a los riesgos climáticos desarrollando estándares laborales obligatorios para proteger a las personas trabajadoras frente a olas de calor y otros impactos, incluyendo adecuación de horarios, protocolos de hidratación, descanso y mecanismos de cese de actividad climática para autónomos y asalariados en alertas extremas."
-   },
-   {
-    "id": "fa-0387",
-    "partido": "fa",
-    "titular": "Teletrabajo, formación, prácticas y trabajo del hogar",
-    "marca_actual": [],
-    "texto": "Teletrabajo, formación, prácticas y trabajo del hogar"
    },
    {
     "id": "fa-0389",
@@ -758,7 +744,7 @@
     "partido": "fa",
     "titular": "Reformar la LAU para proteger el alquiler de locales con contratos de 5 años",
     "marca_actual": [],
-    "texto": "- Protección del alquiler comercial en la LAU: Reformaremos la Ley de Arrendamientos Urbanos (LAU) para proteger a autónomos y pequeñas empresas frente a subidas abusivas en los alquileres de locales y frenar la especulación inmobiliaria. Garantizaremos contratos mínimos de 5 años, un límite legal a las subidas anuales y el derecho a la renovación del contrato (con indemnización por expulsión para especulación). En zonas tensionadas por el turismo, los grandes tenedores deberán sujetarse a un índice de precios de referencia."
+    "texto": "- Protección del alquiler comercial en la LAU: Reformaremos la Ley de Arrendamientos Urbanos (LAU) para proteger a autónomos y pequeñas empresas frente a subidas abusivas en los alquileres de locales y frenar la especulación inmobiliaria. Garantizaremos contratos mínimos de 5 años, un límite legal a las subidas anuales y el derecho a la renovación del contrato (con indemnización por expulsión para especulación). En zonas tensionadas, los grandes tenedores deberán sujetarse a un índice de precios de referencia."
    },
    {
     "id": "fa-0768",

@@ -5,7 +5,7 @@ eleccion: "Elecciones generales (Congreso y Senado), 29 de noviembre de 2026"
 fuente_pdf: "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf"
 tipo_fuente: "oficial (frenteamplio.info)"
 paginas_pdf: 151
-sha256_pdf: "df6e4d967a3a41386656273c32c2df3edc6681b6ee047b190b2ebb91f1a36f04"
+sha256_pdf: "516c5c6caaa04d0bd6f28770a49ae312f79ff3ebcf48967db66adc4ce2335424"
 fecha_descarga: "2026-11-17"
 conversion: "pymupdf4llm 2.1 (sin OCR, sin imagenes) + limpieza: union de palabras y parrafos partidos, indice eliminado, jerarquia de titulos normalizada"
 ---
@@ -546,7 +546,7 @@ Financiación y modelo de una educación pública para la igualdad de oportunida
 
 Financiación y modernización del sector público cultural
 
-- Suelo de inversión pública del 0,2 % del PIB: Garantizaremos por ley una asignación presupuestaria mínima continuada destinada a la cultura de al menos el 0,2 % del PIB estatal.
+- Inversión en cultura del 2 % del gasto público: Alcanzaremos durante la legislatura el objetivo de destinar a cultura el 2 % del gasto total del conjunto de las administraciones públicas, tal y como recomienda la Unión Europea.
 
 - Ley del Sistema Público de la Cultura: Desarrollaremos el mandato del artículo 149.2 de la Constitución, estableciendo las responsabilidades del Estado en materia cultural, un suelo mínimo de inversión pública estatal, garantía de los derechos culturales, mecanismos estables de financiación y cooperación con las comunidades autónomas, respetando sus competencias.
 
@@ -872,6 +872,8 @@ Subir los salarios y mejorar las condiciones de trabajo
 
 - Prohibición de absorción y compensación del SMI: Aclararemos con urgencia las reglas de fijación del SMI imponiendo la prohibición explícita de que pueda ser absorbido o compensado mediante complementos o pluses salariales.
 
+- Cláusulas de revisión salarial ligadas al IPC: Modificaremos el Estatuto de los Trabajadores para que los convenios colectivos incluyan obligatoriamente cláusulas de revisión salarial que preserven el poder adquisitivo. Cuando el convenio no las prevea, las retribuciones pactadas se revisarán de forma subsidiaria conforme al IPC: si suben los precios, suben los salarios.
+
 - Observatorio de Márgenes Empresariales y cláusulas de revisión: Envío de la información del Observatorio de Márgenes Empresariales (adaptada por sector y territorio) a las mesas de negociación de los convenios y obligatoriedad de incluir cláusulas de revisión salarial para preservar el poder adquisitivo mediante una modificación del Estatuto de los Trabajadores que introduzca una previsión de aplicación subsidiaria que obligue a revisar conforme al IPC las retribuciones pactadas en el convenio colectivo. La evolución de los márgenes se debe traducir en mejoras salariales y de condiciones para las plantillas.
 
 - Prevalencia del convenio sectorial y ultraactividad indefinida: Consolidaremos la ultraactividad indefinida de los convenios, limitaremos la inaplicación a situaciones económicas graves acreditadas y extenderemos la prioridad del convenio sectorial sobre el de empresa en materia de jornada, horario y distribución del tiempo de trabajo salvo cuando el convenio colectivo de empresa establezca condiciones más favorables.
@@ -900,7 +902,7 @@ Tiempo de trabajo, registro de jornada digital y jornada continua
 
 - Haremos de la introducción de sistemas de inteligencia artificial una materia de negociación obligatoria, siguiendo el proceso del Acuerdo marco europeo sobre digitalización de 2020, con comisiones paritarias de algoritmos en los convenios.
 
-- Despido, contratación y protección a los trabajadores
+#### Despido, contratación y protección a los trabajadores
 
 - Despido reparador y disuasorio: Reformaremos la indemnización por despido improcedente para que repare el daño real causado a la persona trabajadora y disuada de los despidos injustificados, en línea con el artículo 24 de la Carta Social Europea revisada y con lo concluido por el Comité Europeo de Derechos Sociales sobre el sistema español de indemnización tasada.
 
@@ -952,7 +954,7 @@ Prevención de riesgos psicosociales, salud laboral y mutuas
 
 - Aumentaremos la protección de las personas trabajadoras frente a los riesgos climáticos desarrollando estándares laborales obligatorios para proteger a las personas trabajadoras frente a olas de calor y otros impactos, incluyendo adecuación de horarios, protocolos de hidratación, descanso y mecanismos de cese de actividad climática para autónomos y asalariados en alertas extremas.
 
-Teletrabajo, formación, prácticas y trabajo del hogar
+#### Teletrabajo, formación, prácticas y trabajo del hogar
 
 - Regulación garantista del teletrabajo: Derecho al teletrabajo voluntario y reversible en puestos compatibles, con asunción de gastos y equipos por la empresa y desconexión digital efectiva.
 
@@ -1544,13 +1546,13 @@ Creación de la Banca Pública Estatal
 
 ### 8.1. Simplificación burocrática, digitalización, protección a las pymes y fiscalidad
 
-- Transposición del IVA franquiciado y régimen simplificado: Transpondremos de inmediato la directiva europea del IVA franquiciado para autónomos y pequeñas empresas. Aquellos que facturen menos de 85.000 euros anuales quedarán exentos de liquidaciones periódicas y solo tendrán que presentar una declaración informativa anual. Estableceremos además un régimen de cotización adecuado y una tributación simplificada para autónomos y socios cooperativistas de rentas bajas.
+- Transposición del IVA franquiciado y régimen simplificado: Transpondremos de inmediato la directiva europea del IVA franquiciado para autónomos y pequeñas empresas. Aquellos que facturen menos de 85.000 euros anuales podrán optar por quedar exentos de liquidaciones periódicas y presentar una única declaración informativa anual en lugar de las trimestrales. Estableceremos además una tributación simplificada para autónomos y socios cooperativistas de rentas bajas.
 
-- Apoyaremos a las personas trabajadoras autónomas en situación de bajos ingresos con un régimen específico de cotización. Cuando los ingresos reales percibidos por la persona trabajadora autónoma sean inferiores al SMI anual por causas objetivas, tales como las condiciones del mercado o el inicio de actividad, se podrá acoger a una cotización fija bonificada sin pérdida de derechos de protección.
+- Tarifa plana mientras se ingrese menos del SMI: Vincularemos la tarifa plana de 88 euros a los ingresos y no al tiempo. Hoy se pierde a los dos años; la mantendremos mientras los ingresos reales de la persona trabajadora autónoma sean inferiores al SMI anual, sin pérdida de derechos de protección, para que nadie empiece a pagar más antes de que su negocio sea sólido.
 
 - Plena efectividad del IVA de caja: Haremos plenamente operativo el régimen del IVA de caja, impidiendo de forma efectiva que las grandes empresas limiten o bloqueen su aplicación práctica a pymes y autónomos.
 
-- Ventanilla única, digitalización y acompañamiento: Reforzaremos la ventanilla única administrativa y aceleraremos la digitalización para reducir trabas y trámites burocráticos, ofreciendo servicios públicos de acompañamiento para la modernización de pequeñas y medianas empresas.
+- Ventanilla única, digitalización y acompañamiento: Reforzaremos la ventanilla única administrativa y aceleraremos la digitalización para reducir trabas y trámites burocráticos, ofreciendo servicios públicos de acompañamiento para la modernización de pequeñas y medianas empresas. Unificaremos las ayudas a pymes y autónomos en una convocatoria única, con plazos máximos de resolución breves. Crearemos un Kit Digital para la economía social basado en software libre.
 
 - Pondremos en marcha un Plan Nacional de Adopción de Inteligencia Artificial y tecnologías digitales para pymes, autónomos y entidades de la economía social, con acompañamiento técnico, acceso a la capacidad de computación pública y a espacios de datos y prioridad para las soluciones de código abierto condicionado a la prohibición de despedir y con el objetivo de que en 2030 el 90 % de las pymes alcance al menos una intensidad digital básica.
 
@@ -1562,7 +1564,7 @@ Creación de la Banca Pública Estatal
 
 - Defensa de la competencia bancaria: Garantizaremos la competencia real en el sector financiero, evitando mayores procesos de concentración bancaria y protegiendo a las entidades con vocación explícita de financiación a la economía real.
 
-- Protección del alquiler comercial en la LAU: Reformaremos la Ley de Arrendamientos Urbanos (LAU) para proteger a autónomos y pequeñas empresas frente a subidas abusivas en los alquileres de locales y frenar la especulación inmobiliaria. Garantizaremos contratos mínimos de 5 años, un límite legal a las subidas anuales y el derecho a la renovación del contrato (con indemnización por expulsión para especulación). En zonas tensionadas por el turismo, los grandes tenedores deberán sujetarse a un índice de precios de referencia.
+- Protección del alquiler comercial en la LAU: Reformaremos la Ley de Arrendamientos Urbanos (LAU) para proteger a autónomos y pequeñas empresas frente a subidas abusivas en los alquileres de locales y frenar la especulación inmobiliaria. Garantizaremos contratos mínimos de 5 años, un límite legal a las subidas anuales y el derecho a la renovación del contrato (con indemnización por expulsión para especulación). En zonas tensionadas, los grandes tenedores deberán sujetarse a un índice de precios de referencia.
 
 ### 8.2. Energía a precios justos
 

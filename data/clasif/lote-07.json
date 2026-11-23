@@ -1134,6 +1134,16 @@
   "nota": ""
  },
  {
+  "id": "fa-1001",
+  "subtema": "trab-salarios",
+  "otros": [
+   "trab-sindicatos"
+  ],
+  "titular": "Cláusulas obligatorias de revisión salarial según el IPC en los convenios",
+  "ejes": [],
+  "nota": ""
+ },
+ {
   "id": "fa-0352",
   "subtema": "trab-salarios",
   "otros": [],
@@ -1218,14 +1228,6 @@
    "dig-ia"
   ],
   "titular": "La introducción de inteligencia artificial, materia de negociación obligatoria",
-  "ejes": [],
-  "nota": ""
- },
- {
-  "id": "fa-0362",
-  "subtema": "trab-contratos-despido",
-  "otros": [],
-  "titular": "Despido, contratación y protección a los trabajadores",
   "ejes": [],
   "nota": ""
  },
@@ -1428,14 +1430,6 @@
    "clima"
   ],
   "titular": "Estándares laborales obligatorios frente a olas de calor y riesgos climáticos",
-  "ejes": [],
-  "nota": ""
- },
- {
-  "id": "fa-0387",
-  "subtema": "trab-contratos-despido",
-  "otros": [],
-  "titular": "Teletrabajo, formación, prácticas y trabajo del hogar",
   "ejes": [],
   "nota": ""
  },
