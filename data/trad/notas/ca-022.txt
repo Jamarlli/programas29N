@@ -1,0 +1,30 @@
+ca-022 (es → ca: PCTE, Partido Autónomos, Podemos) — decisiones para revisar
+General: catalán estándar de Cataluña, sin formas valencianas aunque se ha consultado va-022 (mismos ids); «per» + infinitivo final; años con artículo («el 2012», «el setembre de 2026», «a finals del 2025»); «a tot Espanya»; «pyme» → «pime»; «ayudas» → «ajuts»; «paro» → «atur», «desempleo» → «desocupació», «desempleado(s)» → «aturat(s)»; «mayores» → «gent gran», «mayores de 45/55 años» → «més grans de 45/55 anys» (como ca-017); «niños» genérico → «infants» (autonomos-0069), «recoger a los niños» → «anar a buscar els nens» (podemos-0001); «fontaneros/fontanería» → «lampistes/lampisteria»; «Diagnóstico:» → «Diagnòstic:».
+pcte-0097: «empresas de desocupación» / «Desocupación ilegal» → «empreses de desocupació» / «Desocupació il·legal»: se respeta la palabra del original (traductor.md, okupa/ocupa). va-022 usa «desallotjament», que cambia la palabra. En catalán «desocupació» también es «desempleo»; el contexto lo deja claro, pero conviene comprobar.
+pcte-0093: «impuestas con ella» → «imposades amb aquesta llei» (el pronombre «ella» sin antecedente claro en catalán; se refiere a la ley).
+pcte-0106: «ERE» → «ERO» (sigla catalana asentada del término común, como en lotes ca anteriores).
+autonomos-0001: «PAGAS Y CALLAS, ¡ AHORA DECIDE !» → «PAGUES I CALLES, ARA DECIDEIX !» (se quita «¡», como va-022; se mantiene el espacio antes de «!» del original).
+autonomos-0003, 0004, 0005, 0010, 0043, 0102 y otros: nombres de las propuestas traducidos por descriptivos («Quota Zero», «IVA Franquiciat», «IVA de Caixa», «Llicència Exprés», «Dada Única Digital», «Oficina Nacional de Simplificació Normativa»); «Made in Spain» y «Modelo Preston» → «Made in Spain», «Model Preston».
+autonomos-0011: «Bono Primer Empleado» → «Bo Primer Empleat» (traducido como «Bo Cultural Jove» y como va-022; se podría considerar marca y dejarlo).
+autonomos-0009: «chiringuitos» → «xiringuitos» sin comillas (como ca-017 y va).
+autonomos-0013: «ronda el 21,6 %» → «volta el 21,6 %» (DIEC: «voltar», ésser aproximadament).
+autonomos-0017: «de forma directa y regresiva» se mantiene literal («regressiva»), aunque por el sentido parece que debería ser «progresiva».
+autonomos-0028: «cuñas fiscales» → «falques fiscals».
+autonomos-0032: «en los últimos años previo al retiro» (concordancia) → «en els últims anys previs al retir» (regla 11).
+autonomos-0035: «Euríbor» se mantiene con acento (forma catalana plana acabada en -r).
+autonomos-0047: «mercados de abastos y mercadillos» → «mercats d'abastament i mercadets».
+autonomos-0062: «allanamiento» → «violació de domicili» (como va-022 y el Codi penal en catalán); «ocupación ilegal», «mafias de ocupación» → «ocupació il·legal», «màfies d'ocupació» (sin k, como el original).
+autonomos-0082: «escuelas infantiles de 0 a 3 años» → «escoles bressol» (decisión ca-008…012); «educación infantil de primer ciclo» → «educació infantil de primer cicle»; «cheques guardería» → «xecs guarderia».
+autonomos-0088: «desaladoras» → «dessalinitzadores» (DIEC; va-022 «dessaladores»).
+autonomos-0089: «cauces» → «lleres» (va-022 «llits»).
+autonomos-0091: «peonadas» → «jornals» (como va-022).
+autonomos-0095: «guardarraíles» → «barreres de seguretat», «quitamiedos» → «biondes», «doble bionda» igual (como va-022).
+autonomos-0096: «conducción bajo alcohol o drogas» → «conducció sota els efectes de l'alcohol o drogues» (en catalán «sota alcohol» no se dice; mismo sentido, la propia frase del texto dice luego «bajo los efectos»).
+autonomos-0098, 0099: «deporte base» → «esport de base».
+autonomos-0100: «centrales de respaldo» → «centrals de reserva» (como va-022).
+autonomos-0101: «Baleares, Canarias» → «les Balears, les Canàries» con artículo; «Régimen Económico y Fiscal de Canarias» → «Règim Econòmic i Fiscal de Canàries».
+podemos-0001, 0003: «hacer cuentas» / «las cuentas no salgan» → «fer números» / «els números no surtin»; «cita» médica → «hora» («demanes hora al centre de salut»); «la casera» → «la casera» (DIEC: qui lloga una casa).
+podemos-0003: «llevaba esperando más de seis meses» → «feia més de sis mesos que esperava»; podemos-0002: «lleva años trabajando» → «fa anys que treballa».
+podemos-0005: lema «paz, casa y trabajo» → «pau, casa i feina» (va-022 «treball»); «el empleo» → «la feina».
+podemos-0006: la cita de Arrese «un país de propietarios, no de proletarios» se traduce (como va-022), con comillas.
+podemos-0010: «sin residencia efectiva en ellos» → «sense residència efectiva en aquests territoris» (se explicita el referente de «ellos»).
