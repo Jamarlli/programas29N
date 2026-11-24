@@ -1,0 +1,34 @@
+ca-rutas — decisiones para revisar
+Ningún partido del lote tiene el programa original en catalán o valenciano (ERC, Junts, Comuns, CNV y Compromís no están en el lote): todo se traduce del castellano, salvo BNG (gallego) y unas frases en euskera de EH Bildu.
+general: «per» + infinitivo final (no «per a»); «a» + artículo para lugar («a la ciutat», «a les aules», «al món»); «davant (de)» por «frente a/ante»; «continuar» por «seguir»; «investigación» → «recerca» (fa:25, mundo:18, adelante:19, adelante:20, bng:33, pnv:85); «cuidados» → «cures»; «quienes» → «qui»/«els qui» con verbo en plural (pnv:30, pnv:87, d21:101, d21:119).
+ruta:fa:118: «todas, todos y todes» → «totes, tots i totis» (no hay precedente en los lotes ca).
+ruta:fa:40 / psoe:25 / psoe:34: «Estat del benestar» / «Estat de benestar», con la caja y la preposición de cada original.
+ruta:pacma:25, mundo:6, nex:41: «mayores» → «gent gran»; bng:23 «persoas maiores» → «persones grans».
+ruta:pacma:110: «Por nuestros/as mayores» → «Pels nostres i per les nostres grans» (desdoblado, como va-rutas).
+ruta:pacma:13: «zorro» → «guineu».
+ruta:pacma:36: «No más jaulas» → «No més gàbies» (lema).
+ruta:pacma:38: «alimentación forzosa» → «alimentació forçada» (término del foie gras).
+ruta:pacma:87: «empleo» → «ocupació» (va-rutas puso «lloc de treball»).
+ruta:fe:24: errata del original «Regímen» → «Règim».
+ruta:adelante:20: espacio antes de la coma del original («Ciencia , investigación») suprimido.
+ruta:adelante:35: «Andalucía en el Estado» → «Andalusia a l'Estat».
+ruta:adelante:76–83: provincias con su forma catalana (Almeria, Cadis, Còrdova, Màlaga), como en los lotes ca; «Camp de Gibraltar».
+ruta:bng:23: errata del original «dependenciae» → «dependència i».
+ruta:bng:2…62: «Galiza» → «Galícia».
+ruta:bng:54: «en man común» → «en comú» («en mà comuna», de va-rutas, es un calco poco natural en catalán).
+ruta:bng:56: se mantiene el espacio del original en «8.6 .».
+ruta:bildu:34: «Euskera» → «Basc» (como los lotes ca, que usan «basc» para la lengua; va-rutas puso «Èuscar»).
+ruta:bildu:33: «Convenio Económico Navarro» → «Conveni Econòmic Navarrès».
+ruta:bildu:36, bildu:44, titulo:bildu: frases en euskera sin traducir («Euskal Herriko selekzioak», «Bardeak herriarentzat», «Posible egin»).
+ruta:bildu:46: errata del original «ocupacion» → «ocupació».
+ruta:pfac:5, pfac:46: erratas del original «Abolicion», «politica» → «Abolició», «política».
+ruta:ph:16: «Ningún ser humano es ilegal» → «Cap ésser humà no és il·legal» (con «no», normativo).
+titulo:nex: «100% extremeña» → «100 % extremenya» (porcentaje con espacio).
+titulo:soria: «Soria ¡Sí!» se deja tal cual: lema que juega con el nombre del partido (Soria ¡Ya!). En el resto, «Sòria».
+titulo:pnv: «Defendemos Euskadi» → «Defensem Euskadi»; titulo:teruel «Vamos a seguir defendiendo nuestra tierra» → «Continuarem defensant la nostra terra»; titulo:vox «Es sentido común» → «És sentit comú» (como va-rutas).
+ruta:d21:4: «enchufismo» → «endollisme», sin comillas (como los lotes ca).
+ruta:d21:32: «nº1» → «núm. 1».
+ruta:d21:73: «Hucha de Formación para Jóvenes» → «Guardiola de Formació per a Joves» (como los lotes ca).
+ruta:d21:87: «con cabeza» → «amb seny» («amb cap» suena forzado).
+ruta:d21:104: «a lo más alto» → «al més alt», literal.
+ruta:d21:106: «niño» → «infant».
