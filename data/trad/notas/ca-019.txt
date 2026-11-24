@@ -1,0 +1,27 @@
+mundo-0052…0221 (plantilla de fitxes M+J): «Te interesa si te importa» → «T'interessa si t'importa»; «Meta» → «Objectiu»; «Plazo» → «Termini»; «Medida nueva» → «Mesura nova»; «Fuentes consultadas» → «Fonts consultades» (igual que va-019). Temes: «Mayores» → «Gent gran» (com el tema fam-mayores de data/i18n/ca.json), «Jóvenes» → «Joves», «Economía y empleo» → «Economia i ocupació», «Mundo rural» → «Món rural», «Mundo y paz» → «Món i pau».
+mundo-0052…0221: anys amb article («el 2030», «per al 2028», «reforma del 2023», «respecte al 1990»); «dic./ago.» → «des./ag.».
+mundo-0066: «Mesa Estatal por el Blindaje de las Pensiones (MERP)» es deixa en castellà (entitat sense nom català establert); es manté la coma de l'original després de «M+J».
+mundo-0080: «Pilar Uno de la OCDE» → «Pilar U de l'OCDE» (numeral com a nom, igual que va).
+mundo-0089: «personas desempleadas de larga duración» → «persones aturades de llarga durada» (terme habitual a Catalunya; no «desocupades»).
+mundo-0098: «la fontanera» → «la lampista» (forma de Catalunya).
+mundo-0103: l'original no té espai després de «**.» («hace**.Crear»); s'hi afegeix (errata tipogràfica).
+mundo-0111: «a nivel interior como transfronterizo» (hi falta «tanto») → «tant a escala interior com transfronterera» (regla 11). «a nivel europeo/estatal/internacional» → «a escala …» també a 0211 i 0214. «usar y tirar» → «usar i llençar».
+mundo-0113: «Presupuesto de Referencia para unas Condiciones de Vida Dignas (PRCVD)» es deixa en castellà com a títol d'estudi publicat de FOESSA/Càritas (la sigla també és castellana); va-019 el va traduir. Fundación FOESSA → «Fundació FOESSA», Cáritas → «Càritas».
+mundo-0123: frase incompleta a l'original («para que la coordinación … y el compromiso … y la investigación.» sense verb); traduïda literalment. «investigación» → «recerca».
+mundo-0137: falta el punt entre «continuar» i «Todo ello»; s'hi posa (regla 11), com a va.
+mundo-0146: «computarà com a dues places» (va-019 diu «dos places», error que no s'ha copiat).
+mundo-0150: «aprendizaje-servicio» → «aprenentatge servei» (forma establerta a Catalunya, sense guionet).
+mundo-0156: «Agencia Estatal de Investigación» → «Agència Estatal d'Investigació», com als lots ca anteriors (6 ocurrències), malgrat el criteri «recerca» per a l'activitat; a 0118, 0123 i 0155 «investigación» científica → «recerca»; a 0075 i 0217 (investigació del frau / d'atacs) → «investigació».
+mundo-0157: «para que se equipare al de otros países» (concordança defectuosa amb «inversión») → literal «s'equipari al d'altres països».
+mundo-0160: «búsqueda y rescate» → «cerca i rescat».
+mundo-0163: «actuaciones fronterizas» → «actuacions frontereres» (va-019 diu «fronteres», error no copiat); «no devolución» → «no-devolució».
+mundo-0169: «Amnistía Internacional» → «Amnistia Internacional»; «Fundación Ciudadanía Global», «Enlázate por la Justicia», «Coordinadora ONGD», «Plataforma de Infancia», «Plataforma del Tercer Sector» es deixen.
+mundo-0171: «así como el alcanzar la neutralidad» → «així com assolir la neutralitat», per mantenir l'ambigüitat (coordinat amb «reduir» o amb «Donar suport»).
+mundo-0174/0177: «isla de calor urbano» → «illa de calor urbana» (terme establert); «cubierta arbórea» → «coberta arbòria».
+mundo-0179/0181/0184: «naturaleza» com a medi → «natura» («Llei de Restauració de la Natura», com als lots ca anteriors; «solucions basades en la natura»); «naturaleza esencial del agua» → «naturalesa».
+mundo-0181: «cañadas reales» → «carrerades reials»; «que impacta» en singular es manté ambigu.
+mundo-0182: «aves esteparias» → «ocells estepàris».
+mundo-0199: «Fundación Affinity» → «Fundació Affinity» (nom que fa servir la mateixa fundació, amb seu a Barcelona).
+mundo-0211/0218: «Dividendo para la paz mundial» / «Dividendo para la paz» es deixen en castellà (nom de la proposta, entre cometes); «un trillón de dólares» → «un trilió» literal (pot ser el «trillion» anglès, 10^12); «armamentística» → «armamentista».
+mundo-0215: «dobles raseros» → «dobles vares de mesurar»; CIJ/CPI → «Cort Internacional de Justícia», «Cort Penal Internacional».
+mundo-0220/0221: «búsqueda de acuerdos/consensos» → «cerca d'acords/consensos» (per no confondre amb «recerca»).
